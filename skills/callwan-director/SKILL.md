@@ -1,7 +1,7 @@
 ---
 name: callwan-director
 description: 编导分镜与视频出片：用户想做视频时，判定片种，按片种的结构、节奏、镜头语言写出专业分镜表（镜号、时间码、景别角度运镜、画面、台词旁白字幕、音效音乐、转场、叙事目的、片种扩展列），出图前过一道导演审核（节奏机检 + 独立审片，判断每镜秒数拖沓还是过紧），再用用户配置的生图模型（GPT Image、Midjourney 等）给每一镜出分镜图，渲染成可直接发给人的单文件 HTML；配置了视频模型时还能把分镜逐镜生成视频片段并做七维质检（修复走局部修改优先）。覆盖 17 个片种：TVC 广告、品牌宣传片、竖屏短剧、教程、产品宣传片、文旅城市宣传片、微电影、动画短片、知识科普、MG 动画、达人口播带货、纪录片、MV、Vlog、预告片/游戏 PV、片头/开场片、活动纪实。用户说「做个视频」「拍条片子」「出分镜」「分镜表」「分镜脚本」「拍摄脚本」「镜头脚本」「storyboard」「shot list」「帮我策划一条广告/宣传片/短剧/教程」时使用；用户只要单张 3×3 分镜提示词时用 ai-storyboard。
-version: 0.1.0
+version: 0.1.1
 triggers: [导演分镜, 镜头表, 编导, 分镜出片]
 group: video
 ---
@@ -156,7 +156,7 @@ HTML 是单文件，分镜图内嵌，可以直接发人或打印（A4 横向）
 - `references/frame-prompts.md`：分镜图提示词写法、画风库、一致性
 - `references/director-review.md`：导演审片标准（节奏机检规则、拖沓与过紧信号、按剧情功能定时长、意见格式与结论）
 - `references/review-checklist.md`：交付前自检
-- `shared/viral-breakdown.md`：达人口播带货、TVC、产品宣传片要参照爆款或出多版测试时读：五层拆解、20 秒时间轴模板、内容矩阵
+- `shared/viral-breakdown.md`：达人口播带货、TVC、产品宣传片要参照爆款或出多版测试时读：按意图选择拆解角度、核对同类样本、设计可迁移的内容测试
 - `shared/clone-method.md`：用户给了参考片要复刻时读：Keep / Swap / Drop 改写纪律、单变量变体
 - `shared/production-pipeline.md`：批量或多集出片时读：产线六步、资产一致性、质检闭环，以及切片、数字人口播等产线形态
 - `scripts/validate.py` · `scripts/review.py` · `scripts/frames.py` · `scripts/render.py`

@@ -121,7 +121,7 @@ GROUPS = [
     ("写作与内容方法论", [
         ("w-writing", "写作指南(原子洞察/So What/情绪形状)", SHARED / "writing-guide.md", False),
         ("w-frameworks", "六大文章框架", SHARED / "frameworks.md", False),
-        ("w-topic", "选题五维评分", SHARED / "topic-selection.md", False),
+        ("w-topic", "选题依据与方向比较", SHARED / "topic-selection.md", False),
         ("w-deai", "去 AI 味四级流程", SHARED / "de-ai-protocol.md", False),
         ("w-visual", "视觉提示词五要素", SHARED / "visual-prompts.md", False),
         ("w-videoprompt", "视频提示词(3×3 时间结构/四维控制)", SHARED / "video-prompt-guide.md", False),

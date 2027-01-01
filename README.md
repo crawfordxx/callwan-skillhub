@@ -2,7 +2,7 @@
 
 <p align="center">
   面向营销团队和内容创作者的 AI 技能库<br/>
-  <strong>31 个技能 · 14 个场景组</strong><br/>
+  <strong>32 个技能 · 14 个场景组</strong><br/>
   作者 <a href="https://github.com/crawfordxx">马健涵（MJH，@crawfordxx）</a>
 </p>
 
@@ -23,6 +23,7 @@
 
 | 你手里有什么 | 可以直接交给助手的任务 | 建议起点 |
 |---|---|---|
+| 同行作品链接、导出或两次快照 | 哪条累计高，哪条最近还在涨？缺少可比数据时只列候选，别推算销量。 | [爆款发现与对标](skills/callwan-viral-content-analysis/SKILL.md) |
 | 访谈记录和几份报价单 | 哪类客户更值得先服务？列出支持证据，以及什么结果会推翻你的判断。 | [市场调研](skills/callwan-market-research/SKILL.md) |
 | 一个竞品网址 | 从访客第一次看到它追到提交表单前，标出每一步能查到和查不到的证据。 | [竞品营销拆解](skills/callwan-competitor-analysis/SKILL.md) |
 | 近四周账号数据 | 阅读涨了，咨询没涨。先找出哪一步掉了，再排下周的内容。 | [自媒体运营](skills/callwan-social-ops/SKILL.md) |
@@ -40,6 +41,7 @@
 
 | 任务 | 技能 | 拿到的结果 |
 |---|---|---|
+| 爆款发现与内容对标 | [`callwan-viral-content-analysis`](skills/callwan-viral-content-analysis/SKILL.md) | 根据实际数据区分累计热度、区间增长和业务结果，支持[本地复算](skills/callwan-viral-content-analysis/references/compare.md) |
 | 市场调研与进入判断 | [`callwan-market-research`](skills/callwan-market-research/SKILL.md) | 根据买方、采购周期、产能估算细分市场，给出验证方案 |
 | 客户访谈与需求分析 | [`callwan-customer-research`](skills/callwan-customer-research/SKILL.md) | 把访谈、工单和评论整理成购买动机、阻力和反例 |
 | 竞品营销拆解 | [`callwan-competitor-analysis`](skills/callwan-competitor-analysis/SKILL.md) | 从官网或应用链接追踪渠道、价格、落地页和转化路径 |
@@ -55,7 +57,7 @@
 | 留存、续费与复购 | [`callwan-retention`](skills/callwan-retention/SKILL.md) | 按观察窗口核算激活、复购和续费，设计分群干预 |
 | 真人口播剪辑 | [`callwan-talking-head-editor`](skills/callwan-talking-head-editor/SKILL.md) | 先剪人声，再按新时间码安排真人、实拍和动效，交付剪辑单 |
 
-[营销案例与验收题](docs/marketing-examples.md) · [证据与指标口径](shared/marketing-evidence.md) · [项目与文章选读](docs/marketing-sources.md)
+[国内运营案例与反例](shared/domestic-content-cases.md) · [营销案例与验收题](docs/marketing-examples.md) · [证据与指标口径](shared/marketing-evidence.md) · [项目与文章选读](docs/marketing-sources.md)
 
 ### 创意与制作
 
@@ -69,7 +71,7 @@
 | [`callwan-short-drama`](skills/callwan-short-drama/SKILL.md) | 8 片种短剧 / 漫剧：全剧单元与付费点 → 剧本 → 分镜 → 出片 → 剪辑 → 三评委自评 | 🌱 v0.4 |
 | [`callwan-editor`](skills/callwan-editor/SKILL.md) | 逐镜片段拼成片：入出点、三层混音、字幕字卡、成片体检报告 | 🌱 v0.1 |
 | [`callwan-gen-video`](skills/callwan-gen-video/SKILL.md) | 导演式提示词 + 草稿试参数 + 确认出片的视频编排 | 🌱 v0.1 |
-| [`callwan-video-script`](skills/callwan-video-script/SKILL.md) | 3 秒钩子 + 口播逐字稿 + 分镜表的短视频脚本 | 🌱 v0.1 |
+| [`callwan-video-script`](skills/callwan-video-script/SKILL.md) | 按真人语气、实拍素材和目标时长写开场、逐字稿或分镜 | 🌱 v0.2 |
 
 **🎨 设计与图片**
 
@@ -84,8 +86,8 @@
 
 | 技能 | 一句话能力 | 状态 |
 |---|---|---|
-| [`callwan-write-article`](skills/callwan-write-article/SKILL.md) | 选题评分→框架→写作→去 AI 味→配图的深度长文生产线 | 🌱 v0.1 |
-| [`callwan-write-xhs`](skills/callwan-write-xhs/SKILL.md) | 话题或长文 → 3:4 轮播小红书帖，交付发布就绪包 | 🌱 v0.1 |
+| [`callwan-write-article`](skills/callwan-write-article/SKILL.md) | 从选题、采访或原始资料写长文，可局部润色或配图 | 🌱 v0.2 |
+| [`callwan-write-xhs`](skills/callwan-write-xhs/SKILL.md) | 按原始素材选单图、图文轮播或正文草稿 | 🌱 v0.2 |
 | [`callwan-de-ai`](skills/callwan-de-ai/SKILL.md) | 任意文本四级去 AI 味，附逐级对照报告 | 🌱 v0.1 |
 
 **🧩 网页 · 3D · PPT**
@@ -232,13 +234,13 @@ node <skill>/broll/scripts/create.mjs --shot kpi-quad-strip --out 01 --data 01.j
 
 ### callwan-write-article · 深度长文生产线
 
-选题五维评分（每题带原子洞察草稿）→ 六大框架 → 写前八项思考 → 全文写作 → **四级去 AI 味** → 三选一标题 → 配图 → 定稿。
+有明确题目就直接写。需要选题时，依据读者问题、近期样本与作者能提供的材料比较方向，保留观点的证据和反例。
 
 > 案例：[《为什么你收藏了 500 篇教程，还是什么都没学会》](showcase/callwan-write-article/example-01.md) ——痛点型框架，含选题评分与去 AI 味记录；作者亲历和数据留了 `[待补]` 占位，不替作者编。
 
 ### callwan-write-xhs · 小红书图文
 
-原文保留式或提炼式拆页，大字首图（文字排版叠加，绝不让生图写字），一图一观点，8–12 标签，交付"发布就绪包"。
+可以只写正文，也可以围绕实拍或授权资料做图文。按阅读任务决定首图、页数和标签。
 
 > 案例：[《普通人怎么开始跑步（无痛版）》](showcase/callwan-write-xhs/example-01.md) —— 9 图提炼式，含标题三选一、正文文案、标签与免责声明。
 
@@ -285,7 +287,7 @@ node <skill>/broll/scripts/create.mjs --shot kpi-quad-strip --out 01 --data 01.j
 
 ### callwan-video-script · 短视频脚本
 
-3 秒钩子三选一 → 口播逐字稿（读出声不别扭）→ 分镜表（镜号/时长/画面/台词/BGM）。逐字稿和分镜可以排成一张提词卡：选中的钩子高亮，每段左边时间码、中间逐字稿（红色下划线 = 重读，「／」= 停半拍），右边这一段的画面、字幕和音效，拿着就能录。
+根据内容选择开场和节奏，演示留足操作时间，人物表达保留必要停顿。逐字稿和分镜可以排成一张提词卡：选中的钩子高亮，每段左边时间码、中间逐字稿（红色下划线 = 重读，「／」= 停半拍），右边这一段的画面、字幕和音效，拿着就能录。
 
 <p><img src="docs/readme-assets/video-script.jpg" width="60%" alt="口播提词卡"/></p>
 
