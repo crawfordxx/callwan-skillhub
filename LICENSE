@@ -1,21 +1,78 @@
-MIT License
+Callwan SkillHub 使用许可协议（第 1.0 版）
 
-Copyright (c) 2026 xiaoma
+Copyright © 2026 马健涵（MJH，GitHub @crawfordxx）
+https://github.com/crawfordxx/callwan-skillhub
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+一、权利归属与适用范围
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+马健涵（以下简称“作者”）是 Callwan SkillHub 项目的唯一所有人，享有本项目
+原创内容的著作权。本许可适用于随附本许可发布的原创代码、技能、提示词、
+文档、模板及其他原创素材（合称“本项目”）。第三方内容及历史版本见第六条。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+作者保留自行使用、修改、发布和许可本项目的权利。任何被许可人均不因本许可
+取得项目所有权、著作权或独占权。未明确授予的权利由作者保留。
+
+二、非商业使用
+
+任何个人、企业或其他机构均可在全球范围内免费、非独占地为非商业目的下载、
+安装、运行、复制、研究、修改和分享本项目。例如，个人学习、非营利教学及
+不服务于商业经营的研究可依本条进行。
+
+分享原版或修改版时，应保留本许可全文、作者署名、版权声明和适用的第三方
+声明，标明所作修改，不得向接收方承诺本许可未授予的商用权利。
+
+三、商业使用的界限
+
+商业使用指为商业经营或直接、间接获取商业利益而使用本项目，包括使用其
+修改版或将其集成到其他产品中。下列情形均属于商业使用，无论是否单独收费：
+
+  1. 用于企业日常经营、内部生产流程、产品研发、营销推广或获客。
+  2. 用于有偿代做、客户交付、商业培训，或制作广告、带货及其他变现内容。
+  3. 将项目或其中的技能、模板等用于销售、付费下载、订阅服务、托管平台、
+     API、插件或其他商业产品与服务。
+
+本条约束使用本项目的行为，不主张用户输入或独立创作成果的所有权。
+成果中包含本项目受保护内容的，相应部分仍受本许可约束。
+
+四、商用授权
+
+作者仅向以下主体授予全球范围内非独占、可撤回的商用许可：
+
+  1. 万联易达控股集团有限公司（以下简称“万联易达”）。
+  2. 经万联易达就本项目明确书面授权的合作伙伴，限于书面授权载明的
+     合作项目、使用范围和期限。合作关系本身不构成授权。
+
+在授权范围内，上述主体可为第三条所述商业目的复制、修改、运行、集成及
+分发本项目。分发时须遵守第二条中的声明保留和修改标注要求。万联易达应将
+本许可及撤回条件告知合作伙伴，并在书面授权中载明。除本条明确允许的合作
+伙伴授权外，商用许可不得转让或再授权。其他任何个人、企业或机构均不得
+依据本许可商用，关联公司、客户及承包商也不自动取得商用权利。
+
+五、商用授权的撤回与终止
+
+作者可随时以书面通知（包括可留存的电子邮件）撤回对万联易达或特定合作
+伙伴的全部或部分商用授权，无须以违约或任职关系变动为前提。通知送达
+相应被许可人时生效，通知指定更晚日期的，按该日期生效。
+
+万联易达的商用授权终止或缩减时，所有基于该授权取得的合作伙伴商用权限
+同时终止或相应缩减。万联易达应及时通知受影响的合作伙伴。合作伙伴的
+书面授权到期或被万联易达撤回时，其相应商用权限也随之终止。
+
+自终止或缩减生效之日起，相关主体须停止超出剩余授权范围的商业使用，
+包括停止运行相关商业服务、分发和新增交付。已下载、复制、修改或集成
+本项目不构成继续商用的依据。撤回不追溯否定生效前在授权范围内完成的行为。
+
+六、第三方内容与历史版本
+
+第三方代码、字体、素材及其他作品的权利归各自权利人所有，适用其各自的
+许可或授权条件。详见 THIRD_PARTY_NOTICES.md、shared/motion-stack/LICENSES.md
+以及各目录随附的许可文件。本许可不扩大或限制第三方授予的权利。
+
+此前按 MIT 等许可发布的版本仍适用其原许可。本许可不撤销已经合法取得的
+旧版权利，旧版许可也不自动适用于仅依本许可发布的新增或修改内容。
+
+七、其他
+
+本项目按现状提供。在适用法律允许的范围内，作者不对适用性、准确性或
+不侵权作出保证。使用者应自行确认输入素材、生成内容及外部服务的使用权限。
+本许可不限制适用法律规定的无需许可即可行使的权利。

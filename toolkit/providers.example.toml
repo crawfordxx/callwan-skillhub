@@ -1,4 +1,4 @@
-# xiaoma-gen Provider 注册表 — 唯一允许出现具体模型名的地方。
+# callwan-gen Provider 注册表 — 唯一允许出现具体模型名的地方。
 # 这是【示例模板】：复制为 toolkit/providers.toml（已被 gitignore）后填入你自己的 API。
 # 密钥只存环境变量名/文件路径，绝不填值。
 #

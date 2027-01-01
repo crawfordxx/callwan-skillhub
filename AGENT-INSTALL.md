@@ -5,12 +5,12 @@
 ## 安装
 
 ```bash
-D="$HOME/.xiaoma-design-master"
-if [ -d "$D/.git" ]; then git -C "$D" pull --ff-only; else git clone https://github.com/crawfordxx/xiaoma-design-master.git "$D"; fi
+D="$HOME/.callwan-skillhub"
+if [ -d "$D/.git" ]; then git -C "$D" pull --ff-only; else git clone https://github.com/crawfordxx/callwan-skillhub.git "$D"; fi
 "$D/install.sh"
 ```
 
-仓库必须放在长期存在的目录（上面的 `~/.xiaoma-design-master`），**不要克隆到 `/tmp`**——技能是指向仓库的 symlink，
+仓库必须放在长期存在的目录（上面的 `~/.callwan-skillhub`），**不要克隆到 `/tmp`**——技能是指向仓库的 symlink，
 `/tmp` 被系统清理后所有技能都会失效。
 
 `install.sh` 会把 `skills/` 下每个技能 symlink 到已检测到的 Agent 技能目录
@@ -20,8 +20,8 @@ if [ -d "$D/.git" ]; then git -C "$D" pull --ff-only; else git clone https://git
 ## 安装后验证
 
 ```bash
-for s in ~/.claude/skills/xiaoma-*/ ~/.pi/agent/skills/xiaoma-*/; do
-  [ -d "$s" ] && python3 ~/.xiaoma-design-master/tools/smoke_skill.py "$s"
+for s in ~/.claude/skills/callwan-*/ ~/.pi/agent/skills/callwan-*/; do
+  [ -d "$s" ] && python3 ~/.callwan-skillhub/tools/smoke_skill.py "$s"
 done
 ```
 
@@ -30,7 +30,7 @@ done
 
 ## 注意
 
-- 生成类技能（xiaoma-gen-*）需要用户先配置自己的模型 API：
-  复制 `~/.xiaoma-design-master/toolkit/providers.example.toml` → 同目录 `providers.toml` 并填入密钥。
+- 生成类技能（callwan-gen-*）需要用户先配置自己的模型 API：
+  复制 `~/.callwan-skillhub/toolkit/providers.example.toml` → 同目录 `providers.toml` 并填入密钥。
   未配置时这些技能会明确提示，不影响其他技能使用。
 - 安装位置是 symlink：仓库更新（git pull）后技能自动更新，无需重装。

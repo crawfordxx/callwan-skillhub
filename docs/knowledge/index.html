@@ -51,7 +51,7 @@ main{width:100%;max-width:920px;margin:0 auto;padding:48px 56px 120px;overflow-w
 <section class="doc" id="overview">
 <h1>知识地图与阅读路径</h1>
 <h2>创作知识总览</h2>
-<blockquote>本页把 xiaoma-design-master 各技能背后的创作知识汇成一处，口径为<strong>纯知识</strong>：不含平台名、产品名或接口细节。左侧目录按知识域分组，每节自成一体，可按需取用。技能运行时读的是同一批文件，这里只是换成适合人读的排版。</blockquote>
+<blockquote>本页把 callwan-skillhub 各技能背后的创作知识汇成一处，口径为<strong>纯知识</strong>：不含平台名、产品名或接口细节。左侧目录按知识域分组，每节自成一体，可按需取用。技能运行时读的是同一批文件，这里只是换成适合人读的排版。</blockquote>
 <h3>一、知识地图</h3>
 <div class='tbl-wrap'><table><thead><tr>
 <th>知识域</th>
@@ -10860,7 +10860,7 @@ node engine/webcheck.mjs http://localhost:5173/ --widths 390,1024,1280,1440,1920
 <li>手机上能读、能点，没有被截断的内容</li>
 <li>演示经得起较真：换任何条件都对，失败有出口</li>
 </ol>
-<h3>8. 延伸参考（在 xiaoma-gen-ui 技能里，仓库相对路径 <code>skills/xiaoma-gen-ui/references/</code>）</h3>
+<h3>8. 延伸参考（在 callwan-gen-ui 技能里，仓库相对路径 <code>skills/callwan-gen-ui/references/</code>）</h3>
 <div class='tbl-wrap'><table><thead><tr>
 <th>要做的事</th>
 <th>读</th>
@@ -10881,14 +10881,14 @@ node engine/webcheck.mjs http://localhost:5173/ --widths 390,1024,1280,1440,1920
 <th>要做的东西</th>
 <th>走哪条线</th>
 </tr></thead><tbody>
-<tr><td>整片都是代码画的动效片 / MV / 发布片（没有真人）</td><td>xiaoma-studio 主线（STORYBOARD → 合成 → 拼图）</td></tr>
+<tr><td>整片都是代码画的动效片 / MV / 发布片（没有真人）</td><td>callwan-studio 主线（STORYBOARD → 合成 → 拼图）</td></tr>
 <tr><td>真人口播 + 每句话叠一个动效镜头</td><td><strong>本线（B-roll 镜头库）</strong></td></tr>
-<tr><td>AI 生成的片段拼成短剧</td><td>xiaoma-editor</td></tr>
+<tr><td>AI 生成的片段拼成短剧</td><td>callwan-editor</td></tr>
 </tbody></table></div>
 <p>B-roll 片段是<strong>无声的</strong>（30 fps MP4），后期在剪辑软件里和口播对轨；字幕也留给剪辑软件或平台，所以镜头里<strong>底部一条永远留空</strong>（见 <code>broll-rules.md</code> 的安全区）。</p>
 <h3>工作流（不要跳步）</h3>
 <ol>
-<li><strong>拿到逐字稿</strong>。没有就先让用户给；只有视频就用 <code>xiaoma-editor</code> 的转写或剪辑工具导出 SRT。SRT 带时间码，最好。</li>
+<li><strong>拿到逐字稿</strong>。没有就先让用户给；只有视频就用 <code>callwan-editor</code> 的转写或剪辑工具导出 SRT。SRT 带时间码，最好。</li>
 <li><strong>逐句配镜头</strong>：</li>
 </ol>
 <pre><code>   node &lt;skill&gt;/broll/scripts/create.mjs --plan script.txt --out &lt;项目&gt;/plan.json   # 或 script.srt</code></pre>
@@ -10949,7 +10949,7 @@ node engine/webcheck.mjs http://localhost:5173/ --widths 390,1024,1280,1440,1920
 <h3>没有口播素材怎么办</h3>
 <ul>
 <li>不传 <code>--media</code>：带口播窗的镜头会留一个深色占位框，适合先出"镜头草稿"给客户看节奏</li>
-<li>有产品录屏 / 网页截图：用 <code>--images</code> 填进镜头的图片槽位（图表类、UI 类镜头），或者直接走 xiaoma-studio 主线做一个全屏演示镜头</li>
+<li>有产品录屏 / 网页截图：用 <code>--images</code> 填进镜头的图片槽位（图表类、UI 类镜头），或者直接走 callwan-studio 主线做一个全屏演示镜头</li>
 <li>人像抠像（标题在人头后面）：<code>type-behind-subject</code>、<code>type-wall-checklist</code> 需要 <code>--matte person.webm</code>（带 alpha 的人像视频，任何抠像工具都行）；没有就退成标题在人前面的版式</li>
 </ul>
 <h3>交付清单</h3>
@@ -12897,9 +12897,9 @@ if __name__ == &quot;__main__&quot;:
 <th>画面</th>
 <th>字</th>
 </tr></thead><tbody>
-<tr><td>钩子</td><td>[0,6)</td><td>b0 盒子从桌上掉到一半；b1 小马伸手去接；b4 盒盖自己张开咬住一根线</td><td>"它自己会咬线"</td></tr>
-<tr><td>欲望</td><td>[6,12)</td><td>小马看着缠成一团的线堆，又看看盒子</td><td>"十秒，找到那根"</td></tr>
-<tr><td>阻碍</td><td>[12,20)</td><td>线堆占满桌面；小马一扯，整团绷紧不动，弹回</td><td>"越理越乱"</td></tr>
+<tr><td>钩子</td><td>[0,6)</td><td>b0 盒子从桌上掉到一半；b1 小川伸手去接；b4 盒盖自己张开咬住一根线</td><td>"它自己会咬线"</td></tr>
+<tr><td>欲望</td><td>[6,12)</td><td>小川看着缠成一团的线堆，又看看盒子</td><td>"十秒，找到那根"</td></tr>
+<tr><td>阻碍</td><td>[12,20)</td><td>线堆占满桌面；小川一扯，整团绷紧不动，弹回</td><td>"越理越乱"</td></tr>
 <tr><td>行动</td><td>[20,36)</td><td>①线堆塞进盒（b20–25）②盖子合上、盒子鼓一下（b26–31）③再打开，线一根根立好（b32–35）</td><td>无字，三步各一音效</td></tr>
 <tr><td>结果</td><td>[36,44)</td><td>同机位：桌面空了，线在盒里排队</td><td>"一根不缠"</td></tr>
 <tr><td>高潮</td><td>[44,52)</td><td>b44 盒子"啪"合上，桌上剩下的杂物一起被吸进去；角色跳起</td><td>无字</td></tr>
@@ -12917,7 +12917,7 @@ if __name__ == &quot;__main__&quot;:
 <th>例</th>
 </tr></thead><tbody>
 <tr><td><code>id</code></td><td><code>c1</code>、<code>c2</code>…</td><td><code>c1</code></td></tr>
-<tr><td><code>name</code></td><td>≤ 3 字</td><td>小马</td></tr>
+<tr><td><code>name</code></td><td>≤ 3 字</td><td>小川</td></tr>
 <tr><td><code>trait</code></td><td>一句话性格 ≤ 12 字 = 谁 + 一个<strong>会驱动动作</strong>的毛病或习惯；禁形容词堆（可爱、勇敢、聪明）</td><td>急性子，什么都要按两下</td></tr>
 <tr><td><code>color</code></td><td>主色 1 个，全片不重复；主角最亮</td><td>橙红</td></tr>
 <tr><td><code>move</code></td><td>招牌动作 1 个，钩子里做一半、高潮再做一次</td><td>原地小跳两下</td></tr>
@@ -12953,7 +12953,7 @@ if __name__ == &quot;__main__&quot;:
 <pre><code>{
   &quot;meta&quot;:     { &quot;title&quot;: &quot;理线盒·十秒找到那根&quot;, &quot;duration_s&quot;: 30, &quot;bpm&quot;: 120, &quot;beat_s&quot;: 0.5, &quot;total_beats&quot;: 60, &quot;aspect&quot;: &quot;9:16&quot;, &quot;style&quot;: &quot;纸片剪贴&quot; },
   &quot;grid&quot;:     { &quot;hook&quot;: [0, 6], &quot;desire&quot;: [6, 12], &quot;obstacle&quot;: [12, 20], &quot;action&quot;: [20, 36], &quot;result&quot;: [36, 44], &quot;climax&quot;: [44, 52], &quot;endcard&quot;: [52, 56], &quot;freeze&quot;: [56, 60] },
-  &quot;cast&quot;:     [ { &quot;id&quot;: &quot;c1&quot;, &quot;name&quot;: &quot;小马&quot;, &quot;trait&quot;: &quot;急性子，什么都要按两下&quot;, &quot;color&quot;: &quot;#E8734A&quot;, &quot;move&quot;: &quot;原地小跳两下&quot;, &quot;sfx&quot;: &quot;hop&quot;, &quot;catch&quot;: &quot;快快快&quot; } ],
+  &quot;cast&quot;:     [ { &quot;id&quot;: &quot;c1&quot;, &quot;name&quot;: &quot;小川&quot;, &quot;trait&quot;: &quot;急性子，什么都要按两下&quot;, &quot;color&quot;: &quot;#E8734A&quot;, &quot;move&quot;: &quot;原地小跳两下&quot;, &quot;sfx&quot;: &quot;hop&quot;, &quot;catch&quot;: &quot;快快快&quot; } ],
   &quot;props&quot;:    [ { &quot;id&quot;: &quot;p_box&quot;, &quot;name&quot;: &quot;理线盒&quot;, &quot;look&quot;: &quot;扁方盒，橙色，盖子一条缝&quot;, &quot;size&quot;: &quot;中&quot;, &quot;parts&quot;: [&quot;开合&quot;], &quot;enter&quot;: &quot;drop&quot;, &quot;exit&quot;: &quot;keep&quot; } ],
   &quot;music&quot;:    { &quot;bpm&quot;: 120, &quot;pickup_beats&quot;: 2, &quot;hits&quot;: [0, 4, 12, 20, 26, 32, 36, 44, 52, 58], &quot;sections&quot;: [&quot;build@12&quot;, &quot;drop@44&quot;, &quot;outro@56&quot;] },
   &quot;sfx_cues&quot;: [ { &quot;cue&quot;: &quot;drop&quot;, &quot;beat&quot;: 0, &quot;shot&quot;: &quot;S01&quot; }, { &quot;cue&quot;: &quot;hop&quot;, &quot;beat&quot;: 1, &quot;shot&quot;: &quot;S01&quot; } ],
@@ -12985,7 +12985,7 @@ if __name__ == &quot;__main__&quot;:
 </tbody></table></div>
 <p>一镜示例：</p>
 <pre><code>{ &quot;id&quot;: &quot;S07&quot;, &quot;segment&quot;: &quot;obstacle&quot;, &quot;beats&quot;: [12, 16], &quot;shot_size&quot;: &quot;特写&quot;,
-  &quot;visual&quot;: &quot;俯拍桌面，二十根线缠成一团占满画面&quot;, &quot;action&quot;: &quot;小马捏住一根线一扯，整团绷紧又弹回&quot;,
+  &quot;visual&quot;: &quot;俯拍桌面，二十根线缠成一团占满画面&quot;, &quot;action&quot;: &quot;小川捏住一根线一扯，整团绷紧又弹回&quot;,
   &quot;cast&quot;: [&quot;c1&quot;], &quot;props&quot;: [&quot;p_cables&quot;], &quot;text&quot;: &quot;越理越乱&quot;,
   &quot;sfx&quot;: [{ &quot;cue&quot;: &quot;boing&quot;, &quot;beat&quot;: 14 }], &quot;music&quot;: &quot;重@12&quot;, &quot;transition&quot;: &quot;cut&quot; }</code></pre>
 <h4>3.3 Markdown 分镜表（写进 <code>script.md</code> 的列）</h4>
@@ -13003,7 +13003,7 @@ if __name__ == &quot;__main__&quot;:
 <th>音乐</th>
 <th>转场</th>
 </tr></thead><tbody>
-<tr><td>S07</td><td>阻碍</td><td>12–16</td><td>特写</td><td>俯拍桌面，二十根线缠成一团</td><td>小马捏住一根线一扯，整团绷紧又弹回</td><td>小马</td><td>线堆</td><td>越理越乱</td><td>boing@14</td><td>重@12</td><td>cut</td></tr>
+<tr><td>S07</td><td>阻碍</td><td>12–16</td><td>特写</td><td>俯拍桌面，二十根线缠成一团</td><td>小川捏住一根线一扯，整团绷紧又弹回</td><td>小川</td><td>线堆</td><td>越理越乱</td><td>boing@14</td><td>重@12</td><td>cut</td></tr>
 </tbody></table></div>
 <h4>3.4 校验规则</h4>
 <p><strong>error</strong>（必改）：必填缺失；<code>beats</code> 不从 0 起 / 不到 <code>total_beats</code> / 相邻不相接；<code>segment</code> 与 <code>grid</code> 不符；枚举值不认识；<code>id</code> 重复或跳号；<code>cast</code> / <code>props</code> 引用未登记项；<code>text</code> 超字数或同拍两条；一镜 &gt; 3 个角色或道具；<code>transition</code> 为 <code>none</code> 但不是末镜；<code>fade</code> 超过 1 次或不在进 endcard 处；<code>sfx.beat</code> 不在本镜内；<code>music</code> 的 <code>停</code> 超过 1 处或不在 climax 前；钩子段 &gt; 6 拍；定格段 &lt; 规定拍数。</p>
@@ -13640,12 +13640,12 @@ h  = box[3] × src_h × s</code></pre>
 <p><code>find_font(override)</code> 的查找顺序：</p>
 <ol>
 <li>命令行 <code>--font</code></li>
-<li>环境变量 <code>XIAOMA_FONT</code></li>
+<li>环境变量 <code>CALLWAN_FONT</code></li>
 <li>macOS 系统中文黑体 / 苹方 / 冬青黑 / Arial Unicode</li>
 <li>Linux 的 Noto CJK（几个常见发行版路径）/ 文泉驿微米黑、正黑 / Droid Sans Fallback</li>
 <li><code>fc-list :lang=zh file</code> 的第一个</li>
 </ol>
-<p><code>--font</code> 或 <code>XIAOMA_FONT</code> 指了不存在的文件 → 直接报错（不静默退回默认字体， 否则你会拿到一个和预览不一样的成片）。全都找不到 → 报错并给出安装建议 （macOS 自带；Linux 装 <code>fonts-noto-cjk</code> 或 <code>fonts-wqy-microhei</code>）。</p>
+<p><code>--font</code> 或 <code>CALLWAN_FONT</code> 指了不存在的文件 → 直接报错（不静默退回默认字体， 否则你会拿到一个和预览不一样的成片）。全都找不到 → 报错并给出安装建议 （macOS 自带；Linux 装 <code>fonts-noto-cjk</code> 或 <code>fonts-wqy-microhei</code>）。</p>
 <h3>8. 常见翻车</h3>
 <div class='tbl-wrap'><table><thead><tr>
 <th>症状</th>
@@ -14171,7 +14171,7 @@ python3 $S/scripts/check.py film &lt;成片.mp4&gt; [--edl edl.json] [--storyboa
 <h3>技能作者清单（新增技能时自查）</h3>
 <ul>
 <li>[ ] SKILL.md frontmatter 完整（name/version/description/triggers/group/requires）</li>
-<li>[ ] name 与目录名一致，xiaoma- 前缀</li>
+<li>[ ] name 与目录名一致，callwan- 前缀</li>
 <li>[ ] 正文引用的 shared/toolkit 路径全部可解析</li>
 <li>[ ] 正文无模型名、无 provider 域名、无直连 curl</li>
 <li>[ ] 有 auto/interactive 说明</li>
@@ -14856,7 +14856,7 @@ python3 $S/scripts/check.py film &lt;成片.mp4&gt; [--edl edl.json] [--storyboa
 </ol>
 <p>❌ 坏提示词："一张体现高效工作的图，现代风格"（抽象，无视觉锚点） ✅ 好提示词："深夜书桌前的人，笔记本电脑的蓝光照亮侧脸，旁边三个空咖啡杯，窗外是城市灯光，冷暖光对比，电影感，16:9，no text no letters no words"</p>
 <hr>
-<h3>图上文字规则（gen-image / gen-cover / gen-infographic / write-xhs 共用，与 xiaoma-designer 一致）</h3>
+<h3>图上文字规则（gen-image / gen-cover / gen-infographic / write-xhs 共用，与 callwan-designer 一致）</h3>
 <p>成品图上该有的字（封面标题、信息图模块标题、图文社区首图大字）<strong>必须出现在交付物上</strong>——只交一张没字的底图不算完成。两条路：</p>
 <p><strong>A. 模型直出（默认，短文字）</strong>：图上文字块 ≤6 个、每块 ≤12 字（数字、标签、标题）</p>
 <ul>
@@ -16069,7 +16069,7 @@ Keep the same woman&#x27;s face, hairstyle, and outfit consistent throughout the
 <tr><td>文化 / 品牌 / 高端发布</td><td>编辑衬线、玻璃磨砂</td><td>炭色舞台</td></tr>
 <tr><td>观点 / 创意 / 潮流</td><td>描边硬影、粗野大字</td><td>快乐扁平</td></tr>
 <tr><td>数据 / 研究报告</td><td>冰蓝纸面、紫渐变浮板</td><td>机构蓝</td></tr>
-<tr><td>口播视频 B-roll 系列</td><td>B-roll 十六式（见 <code>../../xiaoma-studio/references/broll-styles.md</code>）</td><td>—</td></tr>
+<tr><td>口播视频 B-roll 系列</td><td>B-roll 十六式（见 <code>../../callwan-studio/references/broll-styles.md</code>）</td><td>—</td></tr>
 </tbody></table></div>
 <h4>情绪 → 推荐家族</h4>
 <div class='tbl-wrap'><table><thead><tr>
@@ -16313,7 +16313,7 @@ Keep the same woman&#x27;s face, hairstyle, and outfit consistent throughout the
 <li><strong>关键词</strong>：crimson and gold, finance / 绯红鎏金、金融</li>
 <li><strong>禁忌</strong>：绿色（涨跌语义留给 <code>--pos</code>）、第二暖色</li>
 </ul>
-<blockquote>B-roll / 视频系列还有炭灰薄荷 <code>#11161e/#064e3b/#047857</code>、胡桃青绿 <code>#221812/#fef3c7/#2dd4bf</code>、黑底赤红 <code>#08090c/#ffffff/#ef4444</code>、钴蓝 <code>#0042c7/#ffffff/#ff8a00</code>、绿切割垫 <code>#174834/#15201b/#facc15</code>、做旧羊皮纸 <code>#16161a/#291d14/#b91c1c</code>、陶土桌面 <code>#c49570/#291d16/#0d9488</code>、暗底黄格 <code>#0e1015/#f8fafc/#ffe600</code>，完整令牌见 <code>../../xiaoma-studio/references/broll-styles.md</code>。</blockquote>
+<blockquote>B-roll / 视频系列还有炭灰薄荷 <code>#11161e/#064e3b/#047857</code>、胡桃青绿 <code>#221812/#fef3c7/#2dd4bf</code>、黑底赤红 <code>#08090c/#ffffff/#ef4444</code>、钴蓝 <code>#0042c7/#ffffff/#ff8a00</code>、绿切割垫 <code>#174834/#15201b/#facc15</code>、做旧羊皮纸 <code>#16161a/#291d14/#b91c1c</code>、陶土桌面 <code>#c49570/#291d16/#0d9488</code>、暗底黄格 <code>#0e1015/#f8fafc/#ffe600</code>，完整令牌见 <code>../../callwan-studio/references/broll-styles.md</code>。</blockquote>
 <hr>
 <h3>把一套风格写成设计 token</h3>
 <pre><code>:root {
@@ -16414,12 +16414,12 @@ A/B 建议：…</code></pre>
 <tr><td>网页 3D（声明式 HTML 标签）</td><td><strong>Lume</strong></td><td><code>&lt;lume-box&gt;</code> 这类自定义元素，GPU 渲染</td><td><code>&lt;script src="https://cdn.lume.io/lume.min.js"&gt;</code> 或 <code>npm i lume</code></td></tr>
 <tr><td>数学 / 几何讲解动画</td><td><strong>Manim</strong></td><td>Python，公式、图形、坐标系一站式</td><td><code>pip install manim</code>（Python ≥ 3.11，需 FFmpeg）</td></tr>
 <tr><td>代码写视频（TS，时间轴即代码）</td><td><strong>Motion Canvas</strong></td><td>编辑器实时预览，每帧可寻址</td><td><code>npm i @motion-canvas/core @motion-canvas/2d</code> + 插件</td></tr>
-<tr><td>AI 产品的界面（agent 树、trace、审批、聊天）</td><td><strong>affectUI</strong></td><td>一组件一文件，零依赖，配 Agent 技能</td><td><code>skills/xiaoma-gen-ui/references/affectui/SKILL.md</code></td></tr>
+<tr><td>AI 产品的界面（agent 树、trace、审批、聊天）</td><td><strong>affectUI</strong></td><td>一组件一文件，零依赖，配 Agent 技能</td><td><code>skills/callwan-gen-ui/references/affectui/SKILL.md</code></td></tr>
 <tr><td>让模型流式生成结构化界面</td><td><strong>OpenUI</strong></td><td>OpenUI Lang + 多框架渲染器</td><td><code>npx @openuidev/cli@latest create --name genui-chat-app</code></td></tr>
 <tr><td>React 写视频</td><td><strong>the code-render framework</strong></td><td>生态大，但<strong>公司超过 3 人要买许可</strong></td><td>不收录；需要时用户自己 <code>npx code-render skills add</code></td></tr>
 </tbody></table></div>
-<h3>xiaoma-studio 里的用法：一切以 <code>seek(t)</code> 为准</h3>
-<p>xiaoma-studio 的渲染器只做一件事：对每个 t 调 <code>window.__ms.seek(t)</code>，画面必须是 t 的纯函数（见 <code>skills/xiaoma-studio/references/code-rules.md</code>）。所以接入分两类：</p>
+<h3>callwan-studio 里的用法：一切以 <code>seek(t)</code> 为准</h3>
+<p>callwan-studio 的渲染器只做一件事：对每个 t 调 <code>window.__ms.seek(t)</code>，画面必须是 t 的纯函数（见 <code>skills/callwan-studio/references/code-rules.md</code>）。所以接入分两类：</p>
 <p><strong>时间驱动型（视频可用）</strong>：库自己不走时钟，由你在 <code>render(t)</code> 里喂数据。</p>
 <pre><code>// shifty：纯插值，最适合给 MS.lerp 之外补复杂缓动
 const v = shifty.interpolate({ x: 0, o: 0 }, { x: 320, o: 1 }, prog, &#x27;easeOutExpo&#x27;);
@@ -16453,7 +16453,7 @@ for (const rgba of frames) {                       // 每帧 Uint8Array RGBA
 }
 gif.finish();
 const blob = new Blob([gif.bytes()], { type: &#x27;image/gif&#x27; });</code></pre>
-<h3>xiaoma-gen-ui 里的用法</h3>
+<h3>callwan-gen-ui 里的用法</h3>
 <ul>
 <li>动画默认 Motion，复杂编排再上 anime；affectUI 组件按 <code>references/affectui/SKILL.md</code> 的四步走（找 → 读 → 装 → 接真数据），装完跑它的 <code>checklist.md</code>。</li>
 <li>affectUI 只装 Free 条目（<code>references/affectui/references/catalog.md</code> 第三列写 Free / Pro）。Pro 条目的源码不在开源仓库里，要类似布局就照着截图自己写。</li>
@@ -16500,7 +16500,7 @@ const blob = new Blob([gif.bytes()], { type: &#x27;image/gif&#x27; });</code></p
 <th>本仓库收录</th>
 <th>边界</th>
 </tr></thead><tbody>
-<tr><td>1</td><td><a href="https://github.com/flohoeller/affectui" target="_blank" rel="noopener">flohoeller/affectui</a></td><td><code>b6dd82b</code></td><td>MIT</td><td>✅ 仓库内 Free 组件</td><td><code>skills/xiaoma-gen-ui/references/affectui/</code>（其 Agent 技能 525 个文件 + LICENSE）</td><td>237 个 <strong>Pro</strong> 组件是付费一次性买断，源码不在上游仓库，本仓库没有、也拿不到</td></tr>
+<tr><td>1</td><td><a href="https://github.com/flohoeller/affectui" target="_blank" rel="noopener">flohoeller/affectui</a></td><td><code>b6dd82b</code></td><td>MIT</td><td>✅ 仓库内 Free 组件</td><td><code>skills/callwan-gen-ui/references/affectui/</code>（其 Agent 技能 525 个文件 + LICENSE）</td><td>237 个 <strong>Pro</strong> 组件是付费一次性买断，源码不在上游仓库，本仓库没有、也拿不到</td></tr>
 <tr><td>2</td><td><a href="https://github.com/motiondivision/motion" target="_blank" rel="noopener">motiondivision/motion</a></td><td>motion 15.0.3</td><td>MIT</td><td>✅</td><td><code>vendor/motion/motion.js</code></td><td>—</td></tr>
 <tr><td>3</td><td><a href="https://github.com/juliangarnier/anime" target="_blank" rel="noopener">juliangarnier/anime</a></td><td>animejs 5.0.1</td><td>MIT</td><td>✅</td><td><code>vendor/anime/anime.umd.min.js</code></td><td>v4+ 改了 API（<code>animate()</code> / <code>createScope()</code>），与 v3 教程不通用</td></tr>
 <tr><td>4</td><td><a href="https://github.com/code-render-dev/skills" target="_blank" rel="noopener">code-render-dev/skills</a></td><td>4.0.550</td><td><strong>无 LICENSE 文件</strong></td><td>⚠️</td><td><strong>不收录原文</strong>，只在 <code>README.md</code> 写选型说明</td><td>技能仓库本身没有许可证（package 标 private）；the code-render framework 运行时是自定义许可：个人、≤3 人营利组织、非营利组织免费商用，更大的公司必须买 Company License</td></tr>
@@ -16526,7 +16526,7 @@ const blob = new Blob([gif.bytes()], { type: &#x27;image/gif&#x27; });</code></p
 <p>这不是开源许可证，任何第三方都无法替它改成 MIT。本仓库的处理：</p>
 <ol>
 <li>不收录 <code>code-render-dev/skills</code> 的原文（该仓库没有许可证，默认保留所有权利）</li>
-<li><code>xiaoma-studio</code> 的出片路径不依赖 the code-render framework，走自带的 HTML → MP4 确定性渲染引擎（本仓库 MIT）</li>
+<li><code>callwan-studio</code> 的出片路径不依赖 the code-render framework，走自带的 HTML → MP4 确定性渲染引擎（本仓库 MIT）</li>
 <li>需要the code-render framework 时由用户自己 <code>npx code-render skills add</code> 安装官方技能，许可证问题由用户与 the code-render framework 之间解决</li>
 </ol>
 <h3>affectUI 的 Free / Pro 边界</h3>

@@ -8,10 +8,10 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "toolkit"))
 
-from xiaoma_gen.adapters.base import Adapter  # noqa: E402
-from xiaoma_gen.executor import run_generation  # noqa: E402
-from xiaoma_gen.models import GenResult, ImageRequest  # noqa: E402
-from xiaoma_gen.registry import load_registry  # noqa: E402
+from callwan_gen.adapters.base import Adapter  # noqa: E402
+from callwan_gen.executor import run_generation  # noqa: E402
+from callwan_gen.models import GenResult, ImageRequest  # noqa: E402
+from callwan_gen.registry import load_registry  # noqa: E402
 
 TOML = """\
 [providers.alpha]

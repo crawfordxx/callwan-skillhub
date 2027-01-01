@@ -14,7 +14,7 @@
 
 | # | 项目 | 核对版本 | 许可证 | 商用 | 本仓库收录 | 边界 |
 |---|---|---|---|---|---|---|
-| 1 | [flohoeller/affectui](https://github.com/flohoeller/affectui) | `b6dd82b` | MIT | ✅ 仓库内 Free 组件 | `skills/xiaoma-gen-ui/references/affectui/`（其 Agent 技能 525 个文件 + LICENSE） | 237 个 **Pro** 组件是付费一次性买断，源码不在上游仓库，本仓库没有、也拿不到 |
+| 1 | [flohoeller/affectui](https://github.com/flohoeller/affectui) | `b6dd82b` | MIT | ✅ 仓库内 Free 组件 | `skills/callwan-gen-ui/references/affectui/`（其 Agent 技能 525 个文件 + LICENSE） | 237 个 **Pro** 组件是付费一次性买断，源码不在上游仓库，本仓库没有、也拿不到 |
 | 2 | [motiondivision/motion](https://github.com/motiondivision/motion) | motion 15.0.3 | MIT | ✅ | `vendor/motion/motion.js` | — |
 | 3 | [juliangarnier/anime](https://github.com/juliangarnier/anime) | animejs 5.0.1 | MIT | ✅ | `vendor/anime/anime.umd.min.js` | v4+ 改了 API（`animate()` / `createScope()`），与 v3 教程不通用 |
 | 4 | [remotion-dev/skills](https://github.com/remotion-dev/skills) | 4.0.550 | **无 LICENSE 文件** | ⚠️ | **不收录原文**，只在 `README.md` 写选型说明 | 技能仓库本身没有许可证（package 标 private）；Remotion 运行时是自定义许可：个人、≤3 人营利组织、非营利组织免费商用，更大的公司必须买 Company License |
@@ -41,7 +41,7 @@ Remotion 运行时（`remotion`、`@remotion/*`）的许可证由 Remotion 公�
 这不是开源许可证，任何第三方都无法替它改成 MIT。本仓库的处理：
 
 1. 不收录 `remotion-dev/skills` 的原文（该仓库没有许可证，默认保留所有权利）
-2. `xiaoma-studio` 的出片路径不依赖 Remotion，走自带的 HTML → MP4 确定性渲染引擎（本仓库 MIT）
+2. `callwan-studio` 的出片路径不依赖 Remotion，走自带的 HTML → MP4 确定性渲染引擎（本仓库 MIT）
 3. 需要Remotion 时由用户自己 `npx remotion skills add` 安装官方技能，许可证问题由用户与 Remotion 之间解决
 
 ## affectUI 的 Free / Pro 边界

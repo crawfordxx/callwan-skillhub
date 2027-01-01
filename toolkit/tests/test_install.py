@@ -39,9 +39,9 @@ class InstallTests(unittest.TestCase):
         self.assertEqual(self._installed(self.pi_dir), expected)
         self.assertEqual(self._installed(self.claude_dir), expected)
         # symlink 指向仓库真身
-        link = self.pi_dir / "xiaoma-ppt"
+        link = self.pi_dir / "callwan-ppt"
         self.assertTrue(link.is_symlink())
-        self.assertEqual(link.resolve(), (REPO / "skills" / "xiaoma-ppt").resolve())
+        self.assertEqual(link.resolve(), (REPO / "skills" / "callwan-ppt").resolve())
 
     def test_rerun_is_idempotent(self):
         run_install(self.home)
@@ -51,7 +51,7 @@ class InstallTests(unittest.TestCase):
         self.assertEqual(self._installed(self.pi_dir), expected)
 
     def test_existing_real_dir_is_skipped_with_warning(self):
-        conflict = self.pi_dir / "xiaoma-ppt"
+        conflict = self.pi_dir / "callwan-ppt"
         conflict.mkdir()  # 真实目录，非本仓库 symlink
         (conflict / "keep.txt").write_text("user data")
         r = run_install(self.home)
@@ -61,9 +61,9 @@ class InstallTests(unittest.TestCase):
         self.assertFalse(conflict.is_symlink())
 
     def test_foreign_symlink_is_skipped_not_removed(self):
-        other = self.home / "old-repo" / "xiaoma-ppt"
+        other = self.home / "old-repo" / "callwan-ppt"
         other.mkdir(parents=True)
-        foreign = self.pi_dir / "xiaoma-ppt"
+        foreign = self.pi_dir / "callwan-ppt"
         foreign.symlink_to(other)  # 用户自己的同名链接，指向别处
         r = run_install(self.home)
         self.assertEqual(r.returncode, 0, msg=r.stdout + r.stderr)
@@ -87,9 +87,9 @@ class InstallTests(unittest.TestCase):
         self.assertEqual(self._installed(self.claude_dir), set())
 
     def test_skills_subset(self):
-        r = run_install(self.home, "--skills", "xiaoma-ppt,xiaoma-designer")
+        r = run_install(self.home, "--skills", "callwan-ppt,callwan-designer")
         self.assertEqual(r.returncode, 0, msg=r.stdout + r.stderr)
-        self.assertEqual(self._installed(self.pi_dir), {"xiaoma-ppt", "xiaoma-designer"})
+        self.assertEqual(self._installed(self.pi_dir), {"callwan-ppt", "callwan-designer"})
 
     def test_uninstall_removes_only_our_symlinks(self):
         run_install(self.home)

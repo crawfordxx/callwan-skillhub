@@ -5,7 +5,7 @@
 ## Short-Drama Factory（漫剧老李）
 
 - 来源：Short-Drama Factory v4.9，作者 lixiaoxiao9888-create（老李）
-- 吸收位置：`skills/xiaoma-short-drama/references/series-arc.md`、`continuity-ledger.md`，`dialogue.md` 第 9–10 节，`structure.md` 1.5 行动坚持型、第 4 节两种卡法、6.4 前三集节拍卡，`SKILL.md` 人设表与剧本格式
+- 吸收位置：`skills/callwan-short-drama/references/series-arc.md`、`continuity-ledger.md`，`dialogue.md` 第 9–10 节，`structure.md` 1.5 行动坚持型、第 4 节两种卡法、6.4 前三集节拍卡，`SKILL.md` 人设表与剧本格式
 - 许可证：MIT
 
 ```
@@ -35,7 +35,7 @@ SOFTWARE.
 ## mg-styles-15（15 种 MG 动态设计风格）
 
 - 来源：https://github.com/Vincentwei1021/mg-styles-15 ，作者 Vincentwei1021
-- 吸收位置：`skills/xiaoma-studio/references/mg-prompts/`（15 份完整提示词，原文照录）、`references/mg-styles.md`（15 张风格卡与写新风格卡的模板）、`references/jury.md`（评审与修改提示词、7 维刻度）、`references/prompts.md` 的质量标尺写法、`references/storyboard.md` 的节拍硬指标；`references/audio.md` 只链接其配乐工具包，不分发代码和采样
+- 吸收位置：`skills/callwan-studio/references/mg-prompts/`（15 份完整提示词，原文照录）、`references/mg-styles.md`（15 张风格卡与写新风格卡的模板）、`references/jury.md`（评审与修改提示词、7 维刻度）、`references/prompts.md` 的质量标尺写法、`references/storyboard.md` 的节拍硬指标；`references/audio.md` 只链接其配乐工具包，不分发代码和采样
 - 许可证：MIT
 
 ```
@@ -64,11 +64,11 @@ SOFTWARE.
 
 ## B-roll 镜头库随包的字体、运行时与图标
 
-- **Inter Variable**（`skills/xiaoma-studio/broll/assets/fonts/inter-variable-*.woff2`）：Copyright © The Inter Project Authors，SIL Open Font License 1.1，许可全文见同目录 `inter-OFL.txt`
+- **Inter Variable**（`skills/callwan-studio/broll/assets/fonts/inter-variable-*.woff2`）：Copyright © The Inter Project Authors，SIL Open Font License 1.1，许可全文见同目录 `inter-OFL.txt`
 - **IBM Plex Mono**（`ibm-plex-mono-*.ttf`）：Copyright © IBM Corp.，SIL Open Font License 1.1，见 `ibmplexmono-OFL.txt`
 - **得意黑 Smiley Sans**（`smiley-sans.woff2`）：Copyright © 2022–2023 atelierAnchor，SIL Open Font License 1.1，见 `smiley-sans-OFL.txt`
 - **Noto Sans SC**：仓库不分发字体文件，仅保留许可文本 `noto-sans-sc-OFL.txt`（运行时使用系统自带的中文字体）
-- **GSAP 3.14.2**（`skills/xiaoma-studio/broll/assets/gsap.min.js`）：Copyright 2025 GreenSock，按 https://gsap.com/standard-license 免费使用（允许随项目分发，文件头部的许可声明保留）
+- **GSAP 3.14.2**（`skills/callwan-studio/broll/assets/gsap.min.js`）：Copyright 2025 GreenSock，按 https://gsap.com/standard-license 免费使用（允许随项目分发，文件头部的许可声明保留）
 - **Lucide 图标路径**（`broll/shots/_lm-kit.mjs` 的 `LM_ICONS`）：Copyright © Lucide Contributors，ISC License
 
 ```
@@ -90,12 +90,12 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
 OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ```
 
-## 可编辑演示引擎（skills/xiaoma-ppt/deckkit/framework/vendor）
+## 可编辑演示引擎（skills/callwan-ppt/deckkit/framework/vendor）
 
 - PptxGenJS — MIT，许可全文见 `vendor/PptxGenJS-LICENSE.txt`
 - Lucide — ISC，许可全文见 `vendor/Lucide-LICENSE.txt`
 
-## 故事片引擎（skills/xiaoma-studio/story）
+## 故事片引擎（skills/callwan-studio/story）
 
 - Lucide 图标节点数据 — ISC
 - Noto Sans SC（可变字体子集，`story/plush/engine/fonts`）— SIL Open Font License 1.1
@@ -121,7 +121,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 ### 原样收录技能文档（MIT）
 
-- affectUI（https://github.com/flohoeller/affectui ，Florian Höller，提交 `b6dd82b`）：`skills/xiaoma-gen-ui/references/affectui/`（其 Agent 技能 525 个文件 + LICENSE，原样）。上游标 Pro 的 237 个组件为付费内容，源码不在上游仓库，本仓库未收录。
+- affectUI（https://github.com/flohoeller/affectui ，Florian Höller，提交 `b6dd82b`）：`skills/callwan-gen-ui/references/affectui/`（其 Agent 技能 525 个文件 + LICENSE，原样）。上游标 Pro 的 237 个组件为付费内容，源码不在上游仓库，本仓库未收录。
 
 ### 只写接入说明、不分发代码（MIT）
 

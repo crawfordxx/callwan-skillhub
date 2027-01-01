@@ -7,8 +7,8 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "toolkit"))
 
-from xiaoma_gen.models import GenResult, ImageRequest, LlmRequest, VideoRequest  # noqa: E402
-from xiaoma_gen.registry import ConfigError, Registry, load_registry  # noqa: E402
+from callwan_gen.models import GenResult, ImageRequest, LlmRequest, VideoRequest  # noqa: E402
+from callwan_gen.registry import ConfigError, Registry, load_registry  # noqa: E402
 
 TOML = REPO / "toolkit" / "providers.example.toml"
 

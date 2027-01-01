@@ -17,13 +17,13 @@
 | 网页 3D（声明式 HTML 标签） | **Lume** | `<lume-box>` 这类自定义元素，GPU 渲染 | `<script src="https://cdn.lume.io/lume.min.js">` 或 `npm i lume` |
 | 数学 / 几何讲解动画 | **Manim** | Python，公式、图形、坐标系一站式 | `pip install manim`（Python ≥ 3.11，需 FFmpeg） |
 | 代码写视频（TS，时间轴即代码） | **Motion Canvas** | 编辑器实时预览，每帧可寻址 | `npm i @motion-canvas/core @motion-canvas/2d` + 插件 |
-| AI 产品的界面（agent 树、trace、审批、聊天） | **affectUI** | 一组件一文件，零依赖，配 Agent 技能 | `skills/xiaoma-gen-ui/references/affectui/SKILL.md` |
+| AI 产品的界面（agent 树、trace、审批、聊天） | **affectUI** | 一组件一文件，零依赖，配 Agent 技能 | `skills/callwan-gen-ui/references/affectui/SKILL.md` |
 | 让模型流式生成结构化界面 | **OpenUI** | OpenUI Lang + 多框架渲染器 | `npx @openuidev/cli@latest create --name genui-chat-app` |
 | React 写视频 | **Remotion** | 生态大，但**公司超过 3 人要买许可** | 不收录；需要时用户自己 `npx remotion skills add` |
 
-## xiaoma-studio 里的用法：一切以 `seek(t)` 为准
+## callwan-studio 里的用法：一切以 `seek(t)` 为准
 
-xiaoma-studio 的渲染器只做一件事：对每个 t 调 `window.__ms.seek(t)`，画面必须是 t 的纯函数（见 `skills/xiaoma-studio/references/code-rules.md`）。所以接入分两类：
+callwan-studio 的渲染器只做一件事：对每个 t 调 `window.__ms.seek(t)`，画面必须是 t 的纯函数（见 `skills/callwan-studio/references/code-rules.md`）。所以接入分两类：
 
 **时间驱动型（视频可用）**：库自己不走时钟，由你在 `render(t)` 里喂数据。
 
@@ -67,7 +67,7 @@ gif.finish();
 const blob = new Blob([gif.bytes()], { type: 'image/gif' });
 ```
 
-## xiaoma-gen-ui 里的用法
+## callwan-gen-ui 里的用法
 
 - 动画默认 Motion，复杂编排再上 anime；affectUI 组件按 `references/affectui/SKILL.md` 的四步走（找 → 读 → 装 → 接真数据），装完跑它的 `checklist.md`。
 - affectUI 只装 Free 条目（`references/affectui/references/catalog.md` 第三列写 Free / Pro）。Pro 条目的源码不在开源仓库里，要类似布局就照着截图自己写。

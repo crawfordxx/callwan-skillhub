@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# xiaoma-design-master 冒烟检查（无 key 即可全绿；有 key 追加余额检查）。
+# callwan-skillhub 冒烟检查（无 key 即可全绿；有 key 追加余额检查）。
 set -euo pipefail
 
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
@@ -11,7 +11,7 @@ python3 -m unittest discover -s tools/tests 2>&1 | tail -1
 
 echo "== 2/4 技能 smoke =="
 # 新生成类技能走 strict-gen（禁模型名/禁直连）；旧技能 basic。
-NEW_GEN_SKILLS="xiaoma-replicate xiaoma-write-article xiaoma-write-xhs xiaoma-de-ai xiaoma-gen-image xiaoma-gen-infographic xiaoma-gen-cover xiaoma-gen-video xiaoma-video-script xiaoma-gen-ui"
+NEW_GEN_SKILLS="callwan-replicate callwan-write-article callwan-write-xhs callwan-de-ai callwan-gen-image callwan-gen-infographic callwan-gen-cover callwan-gen-video callwan-video-script callwan-gen-ui"
 fail=0
 for d in skills/*/; do
   name="$(basename "$d")"
@@ -38,7 +38,7 @@ if grep -rniE 'youmind|逆向|reverse[ -]engineer|#reversed|luminaapis|kkhub|kki
 fi
 
 # 有 key 时追加余额检查（不产生成）
-if [ -n "${XIAOMA_PROVIDERS:-}" ] || [ -f toolkit/providers.toml ]; then
+if [ -n "${CALLWAN_PROVIDERS:-}" ] || [ -f toolkit/providers.toml ]; then
   echo "== 附加: 余额查询（有配置才跑） =="
   python3 toolkit/gen.py balance || true
 fi

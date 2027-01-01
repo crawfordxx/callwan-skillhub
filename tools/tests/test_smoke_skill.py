@@ -18,7 +18,7 @@ def run_smoke(skill_dir: str, *extra: str) -> subprocess.CompletedProcess:
 
 
 VALID_FRONTMATTER = """---
-name: xiaoma-demo
+name: callwan-demo
 version: 0.1.0
 description: 演示技能，用于 smoke 测试。
 triggers: [写演示, demo]
@@ -56,20 +56,20 @@ class SmokeBasicTests(unittest.TestCase):
         self._tmp.cleanup()
 
     def test_valid_skill_passes_basic_and_strict(self):
-        d = make_skill(self.root, "xiaoma-demo", VALID_FRONTMATTER)
+        d = make_skill(self.root, "callwan-demo", VALID_FRONTMATTER)
         for extra in ([], ["--strict-gen"]):
             r = run_smoke(str(d), *extra)
             self.assertEqual(r.returncode, 0, msg=f"{extra}: {r.stdout}{r.stderr}")
 
     def test_missing_skill_md_fails(self):
-        d = make_skill(self.root, "xiaoma-demo", None)
+        d = make_skill(self.root, "callwan-demo", None)
         r = run_smoke(str(d))
         self.assertEqual(r.returncode, 1)
         self.assertIn("SKILL.md", r.stdout + r.stderr)
 
     def test_broken_relative_link_fails(self):
         md = VALID_FRONTMATTER + "\n坏链接 [x](shared/missing.md)\n"
-        d = make_skill(self.root, "xiaoma-demo", md)
+        d = make_skill(self.root, "callwan-demo", md)
         r = run_smoke(str(d))
         self.assertEqual(r.returncode, 1)
         self.assertIn("missing.md", r.stdout + r.stderr)
@@ -94,20 +94,20 @@ class SmokeInstalledPathTests(unittest.TestCase):
 
     def test_link_escaping_skill_dir_fails(self):
         md = VALID_FRONTMATTER + "\n旧写法 [x](../../shared/guide.md)\n"
-        d = make_skill(self.root, "xiaoma-demo", md)
+        d = make_skill(self.root, "callwan-demo", md)
         r = run_smoke(str(d))
         self.assertEqual(r.returncode, 1)
         self.assertIn("../../shared/guide.md", r.stdout + r.stderr)
 
     def test_parent_dir_command_path_fails(self):
         md = VALID_FRONTMATTER + "\n执行 `../../toolkit/gen image`\n"
-        d = make_skill(self.root, "xiaoma-demo", md)
+        d = make_skill(self.root, "callwan-demo", md)
         r = run_smoke(str(d))
         self.assertEqual(r.returncode, 1)
         self.assertIn("../", r.stdout + r.stderr)
 
     def test_valid_skill_passes_through_install_symlink(self):
-        d = make_skill(self.root, "xiaoma-demo", VALID_FRONTMATTER)
+        d = make_skill(self.root, "callwan-demo", VALID_FRONTMATTER)
         r = run_smoke(str(self._install_link(d)), "--strict-gen")
         self.assertEqual(r.returncode, 0, msg=r.stdout + r.stderr)
 
@@ -122,7 +122,7 @@ class SmokeFrontmatterTests(unittest.TestCase):
 
     def test_missing_version_warns_only_at_basic(self):
         md = VALID_FRONTMATTER.replace("version: 0.1.0\n", "")
-        d = make_skill(self.root, "xiaoma-demo", md)
+        d = make_skill(self.root, "callwan-demo", md)
         r = run_smoke(str(d))
         self.assertEqual(r.returncode, 0, msg=r.stdout + r.stderr)
         self.assertIn("WARN", r.stdout + r.stderr)
@@ -130,8 +130,8 @@ class SmokeFrontmatterTests(unittest.TestCase):
         self.assertEqual(r.returncode, 1)
 
     def test_name_mismatch_fails_at_strict(self):
-        md = VALID_FRONTMATTER.replace("name: xiaoma-demo", "name: other-name")
-        d = make_skill(self.root, "xiaoma-demo", md)
+        md = VALID_FRONTMATTER.replace("name: callwan-demo", "name: other-name")
+        d = make_skill(self.root, "callwan-demo", md)
         r = run_smoke(str(d), "--strict-gen")
         self.assertEqual(r.returncode, 1)
         self.assertIn("name", r.stdout + r.stderr)
@@ -146,7 +146,7 @@ class SmokeStrictGenTests(unittest.TestCase):
         self._tmp.cleanup()
 
     def _strict_violation(self, snippet: str, needle: str):
-        d = make_skill(self.root, "xiaoma-demo", VALID_FRONTMATTER + "\n" + snippet + "\n")
+        d = make_skill(self.root, "callwan-demo", VALID_FRONTMATTER + "\n" + snippet + "\n")
         r_basic = run_smoke(str(d))
         self.assertEqual(r_basic.returncode, 0, msg=r_basic.stdout + r_basic.stderr)
         r = run_smoke(str(d), "--strict-gen")

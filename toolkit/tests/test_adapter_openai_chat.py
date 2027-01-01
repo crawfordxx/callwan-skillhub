@@ -10,9 +10,9 @@ from unittest import mock
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "toolkit"))
 
-from xiaoma_gen.adapters.base import AdapterError  # noqa: E402
-from xiaoma_gen.adapters.openai_chat import OpenaiChatAdapter  # noqa: E402
-from xiaoma_gen.models import ImageRequest, VideoRequest  # noqa: E402
+from callwan_gen.adapters.base import AdapterError  # noqa: E402
+from callwan_gen.adapters.openai_chat import OpenaiChatAdapter  # noqa: E402
+from callwan_gen.models import ImageRequest, VideoRequest  # noqa: E402
 
 CFG = {
     "key_env": "TEST_OAI_KEY",
@@ -96,7 +96,7 @@ class OkCases(unittest.TestCase):
         with tempfile.NamedTemporaryFile(suffix=".png", delete=False) as f:
             f.write(png); tmp = f.name
         try:
-            from xiaoma_gen.models import LlmRequest
+            from callwan_gen.models import LlmRequest
             ad.generate_llm(LlmRequest(prompt="这张图里有什么", model="m", images=[tmp]))
             content = ft.calls[-1]["body"]["messages"][-1]["content"]
             self.assertIsInstance(content, list)
@@ -143,7 +143,7 @@ class ErrorCases(unittest.TestCase):
     def test_missing_key_raises_with_guidance(self):
         env = {k: v for k, v in os.environ.items() if k != "TEST_OAI_KEY"}
         with mock.patch.dict(os.environ, env, clear=True), \
-             mock.patch("xiaoma_gen.adapters.base.Path") as mph:
+             mock.patch("callwan_gen.adapters.base.Path") as mph:
             mph.return_value.expanduser.return_value.is_file.return_value = False
             with self.assertRaises(AdapterError) as cm:
                 OpenaiChatAdapter("relay", CFG, transport=FakeTransport())

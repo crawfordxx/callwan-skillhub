@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# xiaoma-design-master 技能安装器
+# callwan-skillhub 技能安装器
 #
 # 用法:
 #   ./install.sh                          # 检测 pi 与 Claude Code，全部技能 symlink

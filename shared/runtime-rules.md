@@ -118,7 +118,7 @@ workspace/
 ## 技能作者清单（新增技能时自查）
 
 - [ ] SKILL.md frontmatter 完整（name/version/description/triggers/group/requires）
-- [ ] name 与目录名一致，xiaoma- 前缀
+- [ ] name 与目录名一致，callwan- 前缀
 - [ ] 正文引用的 shared/toolkit 路径全部可解析
 - [ ] 正文无模型名、无 provider 域名、无直连 curl
 - [ ] 有 auto/interactive 说明

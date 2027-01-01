@@ -10,8 +10,8 @@ from unittest import mock
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "toolkit"))
 
-from xiaoma_gen.adapters.openai_images import OpenaiImagesAdapter  # noqa: E402
-from xiaoma_gen.models import ImageRequest, VideoRequest  # noqa: E402
+from callwan_gen.adapters.openai_images import OpenaiImagesAdapter  # noqa: E402
+from callwan_gen.models import ImageRequest, VideoRequest  # noqa: E402
 
 CFG = {
     "key_env": "TEST_OAI_IMG_KEY",

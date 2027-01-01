@@ -43,7 +43,7 @@ final = ""
 
 def run_gen(argv: list[str], extra_env: dict | None = None) -> subprocess.CompletedProcess:
     env = {k: v for k, v in os.environ.items()
-           if k not in ("TESTGEN_KEY", "XIAOMA_PROVIDERS")}
+           if k not in ("TESTGEN_KEY", "CALLWAN_PROVIDERS")}
     if extra_env:
         env.update(extra_env)
     return subprocess.run([sys.executable, str(GEN), *argv],

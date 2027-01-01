@@ -17,7 +17,7 @@
 
 ---
 
-## 图上文字规则（gen-image / gen-cover / gen-infographic / write-xhs 共用，与 xiaoma-designer 一致）
+## 图上文字规则（gen-image / gen-cover / gen-infographic / write-xhs 共用，与 callwan-designer 一致）
 
 成品图上该有的字（封面标题、信息图模块标题、小红书首图大字）**必须出现在交付物上**——只交一张没字的底图不算完成。两条路：
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""xiaoma-gen — 生成能力统一入口（技能只允许通过这里调用模型 API）。
+"""callwan-gen — 生成能力统一入口（技能只允许通过这里调用模型 API）。
 
 用法:
     gen image --prompt "..." [--ref 图] [--ratio 3:4] [--tier draft|final] [--model M] [--out 路径] [--dry-run]
@@ -9,7 +9,7 @@
     gen models [--cap image|video|llm]
     gen balance
 
-配置: --config 路径 > $XIAOMA_PROVIDERS > <toolkit>/providers.toml（用户自己的配置，
+配置: --config 路径 > $CALLWAN_PROVIDERS > <toolkit>/providers.toml（用户自己的配置，
 复制 providers.example.toml 而来）。--dry-run 不需要任何 key。
 """
 from __future__ import annotations
@@ -22,21 +22,21 @@ from pathlib import Path
 TOOLKIT = Path(__file__).resolve().parent
 sys.path.insert(0, str(TOOLKIT))
 
-from xiaoma_gen.adapters.base import AdapterError  # noqa: E402
-from xiaoma_gen.adapters.openai_chat import OpenaiChatAdapter  # noqa: E402
-from xiaoma_gen.adapters.async_video import AsyncVideoAdapter  # noqa: E402
-from xiaoma_gen.adapters.openai_images import OpenaiImagesAdapter  # noqa: E402
-from xiaoma_gen.executor import run_generation  # noqa: E402
-from xiaoma_gen.models import ImageRequest, LlmRequest, VideoRequest  # noqa: E402
-from xiaoma_gen.registry import ConfigError, load_registry  # noqa: E402
+from callwan_gen.adapters.base import AdapterError  # noqa: E402
+from callwan_gen.adapters.openai_chat import OpenaiChatAdapter  # noqa: E402
+from callwan_gen.adapters.async_video import AsyncVideoAdapter  # noqa: E402
+from callwan_gen.adapters.openai_images import OpenaiImagesAdapter  # noqa: E402
+from callwan_gen.executor import run_generation  # noqa: E402
+from callwan_gen.models import ImageRequest, LlmRequest, VideoRequest  # noqa: E402
+from callwan_gen.registry import ConfigError, load_registry  # noqa: E402
 
 ADAPTERS = {"openai-chat": OpenaiChatAdapter, "openai-images": OpenaiImagesAdapter,
              "async-video": AsyncVideoAdapter}  # protocol -> class
 
 
 def default_config_path() -> Path:
-    if os.environ.get("XIAOMA_PROVIDERS"):
-        return Path(os.environ["XIAOMA_PROVIDERS"]).expanduser()
+    if os.environ.get("CALLWAN_PROVIDERS"):
+        return Path(os.environ["CALLWAN_PROVIDERS"]).expanduser()
     return TOOLKIT / "providers.toml"
 
 
