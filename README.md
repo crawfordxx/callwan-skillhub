@@ -1,21 +1,130 @@
-<h1 align="center">callwan-skillhub</h1>
+<h1 align="center">CallWan SkillHub</h1>
 
 <p align="center">
-  17 个 AI 创作技能，覆盖写作、图像、视频、网页、3D 和演示文稿。<br/>
+  面向营销团队和内容创作者的 AI 技能库<br/>
+  <strong>31 个技能 · 14 个场景组</strong><br/>
   作者 <a href="https://github.com/crawfordxx">马健涵（MJH，@crawfordxx）</a>
 </p>
 
 <p align="center">
+  <a href="#从任务开始">从任务开始</a> ·
   <a href="#技能总览">技能总览</a> ·
   <a href="#安装">安装</a> ·
-  <a href="#技能案例">技能案例</a> ·
-  <a href="#创作知识总览">知识总览</a> ·
+  <a href="docs/marketing-examples.md">营销案例</a> ·
+  <a href="#技能案例">创作案例</a> ·
   <a href="#使用许可">使用许可</a>
 </p>
 
+团队准备推一款新产品时，可以先用客户访谈和竞品页面确定卖点，再把同一份证据用于搜索内容、短视频、数字人直播和销售跟进。投放后，用真实的咨询与订单数据决定下一轮改什么。
+
 > **商用限制**　仅万联易达控股集团有限公司及其就本项目书面授权的合作伙伴可在有效授权范围内商用。其他个人、企业和机构仅可非商业使用。详见 [LICENSE](LICENSE)。
 
-## callwan-replicate · 视频复刻
+## 从任务开始
+
+| 你手里有什么 | 可以直接交给助手的任务 | 建议起点 |
+|---|---|---|
+| 访谈记录和几份报价单 | 哪类客户更值得先服务？列出支持证据，以及什么结果会推翻你的判断。 | [市场调研](skills/callwan-market-research/SKILL.md) |
+| 一个竞品网址 | 从访客第一次看到它追到提交表单前，标出每一步能查到和查不到的证据。 | [竞品营销拆解](skills/callwan-competitor-analysis/SKILL.md) |
+| 近四周账号数据 | 阅读涨了，咨询没涨。先找出哪一步掉了，再排下周的内容。 | [自媒体运营](skills/callwan-social-ops/SKILL.md) |
+| 网站报表和 AI 回答截图 | 区分网页收录、品牌被提及和官网被引用，给出一个可复测的页面改稿。 | [SEO](skills/callwan-seo-audit/SKILL.md) · [GEO](skills/callwan-geo-audit/SKILL.md) |
+| 商品表与活动规则 | 做一轮 AI 无人直播彩排，演练换品后问上一个商品、优惠过期和人工接管。 | [直播策划](skills/callwan-ai-live/SKILL.md) |
+| 一条真人原片和字幕 | 保留强调和停顿。帮我选哪些句子露脸，哪些用实拍，哪些做数据动效。 | [口播精剪](skills/callwan-talking-head-editor/SKILL.md) · [动效配镜](skills/callwan-studio/SKILL.md) |
+
+**使用范围**　营销技能可以直接分析你提供的材料。实时调研需要助手有相应的联网或数据访问能力。AI 直播技能提供可彩排的运营方案，实际推流、数字人生成、自动回复和发布需要另接执行工具。仓库中的技能数量与具体客户端的可用清单分开统计。
+
+## 技能总览
+
+[场景组目录](packs.json)按任务整理所有独立技能，便于选用和组合。组名使用 `callwan-pack-*`，安装时使用表中的 `callwan-*` 单技能名。每个技能只有一个主组，其他流程可按需引用。
+
+### 营销与运营
+
+| 任务 | 技能 | 拿到的结果 |
+|---|---|---|
+| 市场调研与进入判断 | [`callwan-market-research`](skills/callwan-market-research/SKILL.md) | 根据买方、采购周期、产能估算细分市场，给出验证方案 |
+| 客户访谈与需求分析 | [`callwan-customer-research`](skills/callwan-customer-research/SKILL.md) | 把访谈、工单和评论整理成购买动机、阻力和反例 |
+| 竞品营销拆解 | [`callwan-competitor-analysis`](skills/callwan-competitor-analysis/SKILL.md) | 从官网或应用链接追踪渠道、价格、落地页和转化路径 |
+| 品牌定位与证据简报 | [`callwan-brand-positioning`](skills/callwan-brand-positioning/SKILL.md) | 对照替代方案，列出卖点、证据及不能承诺的内容 |
+| 广告素材与投放复盘 | [`callwan-ad-review`](skills/callwan-ad-review/SKILL.md) | 把广告开头、受众、消耗和有效咨询放在一起比较 |
+| 营销效果与增长实验 | [`callwan-marketing-measurement`](skills/callwan-marketing-measurement/SKILL.md) | 复算渠道成本、广告回报和增量，明确下一轮对照条件 |
+| 自媒体运营与内容复盘 | [`callwan-social-ops`](skills/callwan-social-ops/SKILL.md) | 定位账号瓶颈，排选题日历，复盘主页访问、关注与咨询 |
+| AI 无人直播策划与演练 | [`callwan-ai-live`](skills/callwan-ai-live/SKILL.md) | 生成 SKU 事实卡、逐段台本、问答分支和人工接管预案 |
+| SEO 诊断与搜索意图 | [`callwan-seo-audit`](skills/callwan-seo-audit/SKILL.md) | 区分抓取、索引、搜索意图与到站后的转化问题 |
+| GEO 与 AI 搜索引用核验 | [`callwan-geo-audit`](skills/callwan-geo-audit/SKILL.md) | 用真实回答核验提及、推荐、来源和准确性，设计复测 |
+| 落地页与表单转化诊断 | [`callwan-landing-page-cro`](skills/callwan-landing-page-cro/SKILL.md) | 定位落地页和表单流失，交付文案改稿、事件定义与对照 |
+| 线索分级与销售交接 | [`callwan-lead-management`](skills/callwan-lead-management/SKILL.md) | 整理线索、区分适配度与购买意向，给销售一份交接单 |
+| 留存、续费与复购 | [`callwan-retention`](skills/callwan-retention/SKILL.md) | 按观察窗口核算激活、复购和续费，设计分群干预 |
+| 真人口播剪辑 | [`callwan-talking-head-editor`](skills/callwan-talking-head-editor/SKILL.md) | 先剪人声，再按新时间码安排真人、实拍和动效，交付剪辑单 |
+
+[营销案例与验收题](docs/marketing-examples.md) · [证据与指标口径](shared/marketing-evidence.md) · [项目与文章选读](docs/marketing-sources.md)
+
+### 创意与制作
+
+**🎬 视频**
+
+| 技能 | 一句话能力 | 状态 |
+|---|---|---|
+| [`callwan-replicate`](skills/callwan-replicate/SKILL.md) | 给一条爆款，换人/换商品/换场景/换画风，镜头切点照原片，硬切 0 帧验收 | 🌱 v0.1 |
+| [`callwan-studio`](skills/callwan-studio/SKILL.md) | 用代码做爆款级动效视频、HTML 幻灯片、动效官网；给真人口播逐句配 B-roll 镜头（507 个模板 + 505 种镜头词典 + 16 套风格 × 4 画幅） | 🏆 成熟 |
+| [`callwan-director`](skills/callwan-director/SKILL.md) | 17 片种编导分镜表 + 分镜图 + 单文件 HTML 交付 | 🏆 成熟 |
+| [`callwan-short-drama`](skills/callwan-short-drama/SKILL.md) | 8 片种短剧 / 漫剧：全剧单元与付费点 → 剧本 → 分镜 → 出片 → 剪辑 → 三评委自评 | 🌱 v0.4 |
+| [`callwan-editor`](skills/callwan-editor/SKILL.md) | 逐镜片段拼成片：入出点、三层混音、字幕字卡、成片体检报告 | 🌱 v0.1 |
+| [`callwan-gen-video`](skills/callwan-gen-video/SKILL.md) | 导演式提示词 + 草稿试参数 + 确认出片的视频编排 | 🌱 v0.1 |
+| [`callwan-video-script`](skills/callwan-video-script/SKILL.md) | 3 秒钩子 + 口播逐字稿 + 分镜表的短视频脚本 | 🌱 v0.1 |
+
+**🎨 设计与图片**
+
+| 技能 | 一句话能力 | 状态 |
+|---|---|---|
+| [`callwan-designer`](skills/callwan-designer/SKILL.md) | 海报/封面/KV/Logo 设计与评审，为生图模型写高质量提示词 | 🏆 成熟 |
+| [`callwan-gen-image`](skills/callwan-gen-image/SKILL.md) | 五要素提示词 + 人物设计逻辑 + 两档生成的生图编排 | 🌱 v0.1 |
+| [`callwan-gen-infographic`](skills/callwan-gen-infographic/SKILL.md) | 知识拆解 + 五大布局框架 + 提示词包的信息图生产线 | 🌱 v0.1 |
+| [`callwan-gen-cover`](skills/callwan-gen-cover/SKILL.md) | 三创意方向 + 平台规格锁定的封面生产线 | 🌱 v0.1 |
+
+**✍️ 写作**
+
+| 技能 | 一句话能力 | 状态 |
+|---|---|---|
+| [`callwan-write-article`](skills/callwan-write-article/SKILL.md) | 选题评分→框架→写作→去 AI 味→配图的深度长文生产线 | 🌱 v0.1 |
+| [`callwan-write-xhs`](skills/callwan-write-xhs/SKILL.md) | 话题或长文 → 3:4 轮播小红书帖，交付发布就绪包 | 🌱 v0.1 |
+| [`callwan-de-ai`](skills/callwan-de-ai/SKILL.md) | 任意文本四级去 AI 味，附逐级对照报告 | 🌱 v0.1 |
+
+**🧩 网页 · 3D · PPT**
+
+| 技能 | 一句话能力 | 状态 |
+|---|---|---|
+| [`callwan-gen-ui`](skills/callwan-gen-ui/SKILL.md) | 指定技术栈 + 10 大设计参考源 + awwwards 级品质自检；内置 10 个带图完整站点模板和 116 套单文件落地页预设 | 🌱 v0.1 |
+| [`callwan-opus3d`](skills/callwan-opus3d/SKILL.md) | three.js 纯代码搭建可嵌入网页的交互式 3D 场景 | 🏆 成熟 |
+| [`callwan-ppt`](skills/callwan-ppt/SKILL.md) | 把任意文档套进你自己的 PPT 模板，出可编辑 pptx。没有模板时用内置 51 套 HTML 演示风格 | 🏆 成熟 |
+
+## 安装
+
+阅读[使用许可](#使用许可)后，可以把这句话发给 Claude Code 或 pi 等支持安装技能的助手。
+
+```
+帮我安装 https://github.com/crawfordxx/callwan-skillhub 里的全部技能到你的技能目录
+```
+
+只想试用竞品、搜索和直播时，在仓库根目录按需安装。目标助手的技能目录需要已存在。
+
+```bash
+./install.sh --skills callwan-competitor-analysis,callwan-seo-audit,callwan-geo-audit,callwan-ai-live
+```
+
+已安装旧版的用户，更新仓库后重新运行安装器即可添加新技能。也可以按 [安装说明](AGENT-INSTALL.md) 手动安装。生成类技能需要配置自己的模型服务。
+
+**从旧版升级**　技能名统一改为 `callwan-*`。请先在原仓库目录运行 `./install.sh --uninstall` 移除该仓库创建的旧链接，更新后再运行 `./install.sh`。自定义脚本和配置请同步改用 `callwan_gen`、`CALLWAN_PROVIDERS`、`CALLWAN_FONT` 和 `CALLWAN_ASR_MODEL`。
+
+---
+
+## 技能案例
+
+### 营销复盘 · 为什么表单更便宜，销售却拿不到客户？
+
+一组虚构的同周期数据中，素材甲花费 1,200 元带来 60 份表单，素材乙同样花费带来 40 份。按表单成本看，甲只要 20 元，乙要 30 元。销售核实后，甲有 6 条有效线索，乙有 10 条。每条有效线索实际花了 **200 元和 120 元**。
+
+这时值得检查的是广告承诺是否筛选到了合适客户。下一轮保持人群和预算不变，只改开头的适用条件，再按同一规则判定有效线索。[查看完整演练](docs/marketing-examples.md)
+
+### callwan-replicate · 视频复刻
 
 **给一条爆款视频，换掉你想换的（人物、商品、场景、画风），其余全部照原片来**：镜头切换时机、机位、构图、运镜、动作节拍。
 
@@ -66,86 +175,6 @@
 | 回拼验收 | 脚本：按原片帧率整数帧回拼，帧数守恒，硬切 0 帧检查 | 无字底片、分屏、看板、GIF、验收报告 |
 
 ---
-
-## 技能总览
-
-**🎬 视频**
-
-| 技能 | 一句话能力 | 状态 |
-|---|---|---|
-| **callwan-replicate** 🆕 | 给一条爆款，换人/换商品/换场景/换画风，镜头切点照原片，硬切 0 帧验收 | 🌱 v0.1 |
-| **callwan-studio** | 用代码做爆款级动效视频、HTML 幻灯片、动效官网；给真人口播逐句配 B-roll 镜头（507 个模板 + 505 种镜头词典 + 16 套风格 × 4 画幅） | 🏆 成熟 |
-| **callwan-director** | 17 片种编导分镜表 + 分镜图 + 单文件 HTML 交付 | 🏆 成熟 |
-| **callwan-short-drama** | 8 片种短剧 / 漫剧：全剧单元与付费点 → 剧本 → 分镜 → 出片 → 剪辑 → 三评委自评 | 🌱 v0.4 |
-| **callwan-editor** | 逐镜片段拼成片：入出点、三层混音、字幕字卡、成片体检报告 | 🌱 v0.1 |
-| **callwan-gen-video** | 导演式提示词 + 草稿试参数 + 确认出片的视频编排 | 🌱 v0.1 |
-| **callwan-video-script** | 3 秒钩子 + 口播逐字稿 + 分镜表的短视频脚本 | 🌱 v0.1 |
-
-**🎨 设计与图片**
-
-| 技能 | 一句话能力 | 状态 |
-|---|---|---|
-| **callwan-designer** | 海报/封面/KV/Logo 设计与评审，为生图模型写高质量提示词 | 🏆 成熟 |
-| **callwan-gen-image** | 五要素提示词 + 人物设计逻辑 + 两档生成的生图编排 | 🌱 v0.1 |
-| **callwan-gen-infographic** | 知识拆解 + 五大布局框架 + 提示词包的信息图生产线 | 🌱 v0.1 |
-| **callwan-gen-cover** | 三创意方向 + 平台规格锁定的封面生产线 | 🌱 v0.1 |
-
-**✍️ 写作**
-
-| 技能 | 一句话能力 | 状态 |
-|---|---|---|
-| **callwan-write-article** | 选题评分→框架→写作→去 AI 味→配图的深度长文生产线 | 🌱 v0.1 |
-| **callwan-write-xhs** | 话题或长文 → 3:4 轮播小红书帖，交付发布就绪包 | 🌱 v0.1 |
-| **callwan-de-ai** | 任意文本四级去 AI 味，附逐级对照报告 | 🌱 v0.1 |
-
-**🧩 网页 · 3D · PPT**
-
-| 技能 | 一句话能力 | 状态 |
-|---|---|---|
-| **callwan-gen-ui** | 指定技术栈 + 10 大设计参考源 + awwwards 级品质自检；内置 10 个带图完整站点模板和 116 套单文件落地页预设 | 🌱 v0.1 |
-| **callwan-opus3d** | three.js 纯代码搭建可嵌入网页的交互式 3D 场景 | 🏆 成熟 |
-| **callwan-ppt** | 把任意文档套进你自己的 PPT 模板，出可编辑 pptx。没有模板时用内置 51 套 HTML 演示风格 | 🏆 成熟 |
-
-## 📊 我想做……用哪个？
-
-| 你说 | 它接手 |
-|---|---|
-| "照这条爆款做一条同款 / 换成我的产品" | callwan-replicate |
-| "把这段视频换个人、换个场景、换个画风" | callwan-replicate |
-| "我要做个宣传片/动效视频（代码渲染）" | callwan-studio |
-| "把这段视频拆成分镜 / 帮我出分镜表" | callwan-director |
-| "做个 AI 短剧 / 漫剧，写剧本和分镜" | callwan-short-drama |
-| "把这些片段剪成片，配乐加字幕" | callwan-editor |
-| "用 AI 生成一段视频" | callwan-gen-video |
-| "写个短视频口播脚本" | callwan-video-script |
-| "把这个古镇做成 3D 网页模型" | callwan-opus3d |
-| "把这份文档套进公司 PPT 模板" | callwan-ppt |
-| "做张海报 / 封面 / KV" | callwan-designer |
-| "给这篇文章配张封面" | callwan-gen-cover |
-| "做张知识信息图" | callwan-gen-infographic |
-| "生成一张图（要控制风格比例）" | callwan-gen-image |
-| "写篇深度文章 / 公众号" | callwan-write-article |
-| "做成小红书图文" | callwan-write-xhs |
-| "这段太像 AI 写的，改改" | callwan-de-ai |
-| "做个网站 / 落地页 / 作品集" | callwan-gen-ui |
-| "给口播视频配 B-roll / 逐句配镜头 / 做榜单、步骤条、章节卡叠加层" | callwan-studio（B-roll 镜头库） |
-| "做分享图 / OG 图 / 产品海报" | callwan-gen-cover |
-
-## 安装
-
-阅读[使用许可](#使用许可)后，可以把这句话发给 Claude Code 或 pi 等支持安装技能的助手。
-
-```
-帮我安装 https://github.com/crawfordxx/callwan-skillhub 里的全部技能到你的技能目录
-```
-
-也可以按 [安装说明](AGENT-INSTALL.md) 手动安装。生成类技能需要配置自己的模型服务。
-
-**从旧版升级**　技能名统一改为 `callwan-*`。请先在原仓库目录运行 `./install.sh --uninstall` 移除该仓库创建的旧链接，更新后再运行 `./install.sh`。自定义脚本和配置请同步改用 `callwan_gen`、`CALLWAN_PROVIDERS`、`CALLWAN_FONT` 和 `CALLWAN_ASR_MODEL`。
-
----
-
-## 技能案例
 
 ### callwan-studio · 代码驱动动效视频
 
@@ -299,7 +328,7 @@ node <skill>/broll/scripts/create.mjs --shot kpi-quad-strip --out 01 --data 01.j
 
 ## 使用许可
 
-[马健涵（MJH，@crawfordxx）](https://github.com/crawfordxx) 是 Callwan SkillHub 的唯一所有人，保留项目原创内容的著作权。作者授予万联易达的商用许可为**非独占、可撤回**的许可，项目所有权仍归作者。
+[马健涵（MJH，@crawfordxx）](https://github.com/crawfordxx) 是 CallWan SkillHub 的唯一所有人，保留项目原创内容的著作权。作者授予万联易达的商用许可为**非独占、可撤回**的许可，项目所有权仍归作者。
 
 | 使用场景 | 是否允许 |
 | --- | --- |

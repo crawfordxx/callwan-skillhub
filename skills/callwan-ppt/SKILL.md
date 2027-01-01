@@ -1,6 +1,9 @@
 ---
 name: callwan-ppt
 description: 把文档内容（Markdown、Word docx/doc、txt、rtf、odt、wps、html、pdf 都行）套进用户自己的 PPT 模板，生成可编辑的 .pptx：自动拆解模板（每页是封面/目录/章节/内容/结尾、哪些是可填的文字框、内容能放在哪块区域、主色辅色字体圆角），按内容形态匹配版式（数字→大数字、步骤→流程、表格→原生图表、对比→左右对比、引用→金句），所有颜色字体都取自模板，背景、母版、logo、装饰原样保留；附不用看图也能用的体检工具（溢出、出界、压字、示例字残留、对比度）。当用户要「用这个模板做 PPT」「把 md/Word/txt/文档/大纲套进公司模板」「按模板出一份汇报/路演/培训课件」「模板 + 内容 → pptx」时使用。任何能写代码、跑 Python 的模型或 agent 都能用。
+version: 0.1.0
+triggers: [PPT 模板, 套版, 演示文稿]
+group: slides
 ---
 
 # callwan-ppt

@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "id": "callwan-pack-insights",
+      "title": "市场调研",
+      "skills": [
+        "callwan-market-research",
+        "callwan-customer-research",
+        "callwan-competitor-analysis"
+      ]
+    },
+    {
+      "id": "callwan-pack-brand",
+      "title": "品牌营销",
+      "skills": [
+        "callwan-brand-positioning",
+        "callwan-ad-review",
+        "callwan-marketing-measurement"
+      ]
+    },
+    {
+      "id": "callwan-pack-content",
+      "title": "自媒体创作",
+      "skills": [
+        "callwan-write-article",
+        "callwan-write-xhs",
+        "callwan-de-ai"
+      ]
+    },
+    {
+      "id": "callwan-pack-publishing",
+      "title": "自媒体运营",
+      "skills": [
+        "callwan-social-ops"
+      ]
+    },
+    {
+      "id": "callwan-pack-live",
+      "title": "AI 直播",
+      "skills": [
+        "callwan-ai-live"
+      ]
+    },
+    {
+      "id": "callwan-pack-seo",
+      "title": "SEO 搜索优化",
+      "skills": [
+        "callwan-seo-audit"
+      ]
+    },
+    {
+      "id": "callwan-pack-geo",
+      "title": "GEO 与 AI 引用",
+      "skills": [
+        "callwan-geo-audit"
+      ]
+    },
+    {
+      "id": "callwan-pack-website",
+      "title": "网站与转化",
+      "skills": [
+        "callwan-gen-ui",
+        "callwan-landing-page-cro"
+      ]
+    },
+    {
+      "id": "callwan-pack-sales",
+      "title": "客户跟进与留存",
+      "skills": [
+        "callwan-lead-management",
+        "callwan-retention"
+      ]
+    },
+    {
+      "id": "callwan-pack-video",
+      "title": "视频制作",
+      "skills": [
+        "callwan-director",
+        "callwan-gen-video",
+        "callwan-video-script",
+        "callwan-replicate"
+      ]
+    },
+    {
+      "id": "callwan-pack-editing",
+      "title": "视频剪辑",
+      "skills": [
+        "callwan-talking-head-editor",
+        "callwan-editor"
+      ]
+    },
+    {
+      "id": "callwan-pack-drama",
+      "title": "短剧创作",
+      "skills": [
+        "callwan-short-drama"
+      ]
+    },
+    {
+      "id": "callwan-pack-poster",
+      "title": "设计与配图",
+      "skills": [
+        "callwan-designer",
+        "callwan-gen-image",
+        "callwan-gen-infographic",
+        "callwan-gen-cover",
+        "callwan-opus3d"
+      ]
+    },
+    {
+      "id": "callwan-pack-slides",
+      "title": "演示与动效",
+      "skills": [
+        "callwan-ppt",
+        "callwan-studio"
+      ]
+    }
+  ]
+}

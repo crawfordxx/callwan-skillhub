@@ -4,6 +4,8 @@
 
 ## 安装
 
+[场景组清单](packs.json)中的每个组都列出成员。按组安装时，先把对应的 `skills` 数组展开成逗号分隔的单技能名传给 `--skills`。不要把组 ID 当作单技能目录。营销模板可以直接分析用户提供的资料，授权数据源和推流等外部服务需另行接入。
+
 ```bash
 D="$HOME/.callwan-skillhub"
 if [ -d "$D/.git" ]; then git -C "$D" pull --ff-only; else git clone https://github.com/crawfordxx/callwan-skillhub.git "$D"; fi
@@ -33,4 +35,4 @@ done
 - 生成类技能（callwan-gen-*）需要用户先配置自己的模型 API：
   复制 `~/.callwan-skillhub/toolkit/providers.example.toml` → 同目录 `providers.toml` 并填入密钥。
   未配置时这些技能会明确提示，不影响其他技能使用。
-- 安装位置是 symlink：仓库更新（git pull）后技能自动更新，无需重装。
+- 安装位置是 symlink：仓库更新（git pull）后已链接的技能自动更新。新增目录需重新运行安装器，按需安装时保留原来的选择。

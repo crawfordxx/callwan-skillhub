@@ -1,6 +1,9 @@
 ---
 name: callwan-designer
 description: Use when creating or reviewing visual designs - 海报、宣传图、封面图、KV、Banner、插画 brief、公众号配图、书籍/播客封面、Logo/品牌标识/店标、活动物料，或需要评审打分、改进现有设计、为文生图模型撰写高质量设计提示词时。适用于任何主题的视觉表达任务。
+version: 0.1.0
+triggers: [视觉设计, 海报评审, 品牌视觉, KV 设计]
+group: image
 ---
 
 # callwan-designer
