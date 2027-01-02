@@ -1,0 +1,10 @@
+{
+  "source": "../marketing/citrus-post.mp4",
+  "fps": 30, "lufs_target": -16, "tail_black": 0, "asr": false,
+  "shots": [
+    {"no":1, "at":0,   "start":3,   "dur":1,   "planned":1,   "has_line":false, "flags":[]},
+    {"no":2, "at":1,   "start":6,   "dur":1.1, "planned":1.1, "has_line":false, "flags":[]},
+    {"no":3, "at":2.1, "start":7.9, "dur":1.7, "planned":1.7, "has_line":false, "flags":[]},
+    {"no":4, "at":3.8, "start":12.8,"dur":2.2, "planned":2.2, "has_line":false, "flags":[]}
+  ]
+}

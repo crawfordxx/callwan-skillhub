@@ -10,12 +10,15 @@
   <a href="#从任务开始">从任务开始</a> ·
   <a href="#技能总览">技能总览</a> ·
   <a href="#安装">安装</a> ·
-  <a href="docs/marketing-examples.md">营销案例</a> ·
+  <a href="docs/gallery-index.md">全部 32 个案例</a> ·
+  <a href="#营销案例">营销案例</a> ·
   <a href="#技能案例">创作案例</a> ·
   <a href="#使用许可">使用许可</a>
 </p>
 
 团队准备推一款新产品时，可以先用客户访谈和竞品页面确定卖点，再把同一份证据用于搜索内容、短视频、数字人直播和销售跟进。投放后，用真实的咨询与订单数据决定下一轮改什么。
+
+**先看成品**　[按技能选案例](docs/gallery-index.md) · [15 份独立报告](#单技能案例) · [橘信冬季礼赠企划](#营销案例) · [短剧与剪辑](#技能案例)
 
 > **商用限制**　仅万联易达控股集团有限公司及其就本项目书面授权的合作伙伴可在有效授权范围内商用。其他个人、企业和机构仅可非商业使用。详见 [LICENSE](LICENSE)。
 
@@ -118,7 +121,86 @@
 
 ---
 
+## 单技能案例
+
+从办公室咖啡机选址到徒步装备口播精剪，下面每张封面都来自对应的三页报告。点击封面看完整案例和试做任务，点 PDF 下载。品牌、访谈与经营数据均为虚构。
+
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="showcase/callwan-market-research/README.md"><img src="showcase/callwan-market-research/preview.png" width="100%" alt="首批咖啡机，先装在哪里？"/><br/>市场调研</a> · <a href="showcase/callwan-market-research/case.pdf">PDF</a></td>
+    <td width="33%" align="center"><a href="showcase/callwan-customer-research/README.md"><img src="showcase/callwan-customer-research/preview.png" width="100%" alt="读书会，为什么有人临时退席？"/><br/>客户访谈</a> · <a href="showcase/callwan-customer-research/case.pdf">PDF</a></td>
+    <td width="33%" align="center"><a href="showcase/callwan-competitor-analysis/README.md"><img src="showcase/callwan-competitor-analysis/preview.png" width="100%" alt="体验课，何时才看得到余位？"/><br/>竞品拆解</a> · <a href="showcase/callwan-competitor-analysis/case.pdf">PDF</a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="showcase/callwan-viral-content-analysis/README.md"><img src="showcase/callwan-viral-content-analysis/preview.png" width="100%" alt="收藏榜第一，今天还在涨吗？"/><br/>爆款发现</a> · <a href="showcase/callwan-viral-content-analysis/case.pdf">PDF</a></td>
+    <td width="33%" align="center"><a href="showcase/callwan-brand-positioning/README.md"><img src="showcase/callwan-brand-positioning/preview.png" width="100%" alt="人到齐了，还能再练两首吗？"/><br/>品牌定位</a> · <a href="showcase/callwan-brand-positioning/case.pdf">PDF</a></td>
+    <td width="33%" align="center"><a href="showcase/callwan-ad-review/README.md"><img src="showcase/callwan-ad-review/preview.png" width="100%" alt="点击少了一半，值得停吗？"/><br/>广告复盘</a> · <a href="showcase/callwan-ad-review/case.pdf">PDF</a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="showcase/callwan-marketing-measurement/README.md"><img src="showcase/callwan-marketing-measurement/preview.png" width="100%" alt="优惠带来的订单，值多少？"/><br/>增长衡量</a> · <a href="showcase/callwan-marketing-measurement/case.pdf">PDF</a></td>
+    <td width="33%" align="center"><a href="showcase/callwan-social-ops/README.md"><img src="showcase/callwan-social-ops/preview.png" width="100%" alt="播放翻倍，试听预约去哪了？"/><br/>自媒体运营</a> · <a href="showcase/callwan-social-ops/case.pdf">PDF</a></td>
+    <td width="33%" align="center"><a href="showcase/callwan-ai-live/README.md"><img src="showcase/callwan-ai-live/preview.png" width="100%" alt="换品十秒后，观众追问旧券"/><br/>直播策划</a> · <a href="showcase/callwan-ai-live/case.pdf">PDF</a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="showcase/callwan-seo-audit/README.md"><img src="showcase/callwan-seo-audit/preview.png" width="100%" alt="能打开的服务页，为什么没曝光？"/><br/>SEO 诊断</a> · <a href="showcase/callwan-seo-audit/case.pdf">PDF</a></td>
+    <td width="33%" align="center"><a href="showcase/callwan-geo-audit/README.md"><img src="showcase/callwan-geo-audit/preview.png" width="100%" alt="回答提到店名，就算推荐吗？"/><br/>AI 引用核验</a> · <a href="showcase/callwan-geo-audit/case.pdf">PDF</a></td>
+    <td width="33%" align="center"><a href="showcase/callwan-landing-page-cro/README.md"><img src="showcase/callwan-landing-page-cro/preview.png" width="100%" alt="预约页里，有多少人卡在上传？"/><br/>落地页转化</a> · <a href="showcase/callwan-landing-page-cro/case.pdf">PDF</a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="showcase/callwan-lead-management/README.md"><img src="showcase/callwan-lead-management/preview.png" width="100%" alt="询价最急的，需要先回吗？"/><br/>销售交接</a> · <a href="showcase/callwan-lead-management/case.pdf">PDF</a></td>
+    <td width="33%" align="center"><a href="showcase/callwan-retention/README.md"><img src="showcase/callwan-retention/preview.png" width="100%" alt="小袋茶卖得好，还会再买吗？"/><br/>复购留存</a> · <a href="showcase/callwan-retention/case.pdf">PDF</a></td>
+    <td width="33%" align="center"><a href="showcase/callwan-talking-head-editor/README.md"><img src="showcase/callwan-talking-head-editor/preview.png" width="100%" alt="剪掉重录，别剪掉押金条件"/><br/>口播精剪</a> · <a href="showcase/callwan-talking-head-editor/case.pdf">PDF</a></td>
+  </tr>
+</table>
+
+[查看全部 32 个技能的交付样例](docs/gallery-index.md) · [复算骑行图文快照](showcase/callwan-viral-content-analysis/observations.json) · [对照口播剪前与剪后字幕](showcase/callwan-talking-head-editor/README.md)
+
+## 营销案例
+
+### 橘信 · 把冬天寄给你
+
+“名单还没齐，财务先要总价。”这句采购访谈改变了礼盒的卖法。先让行政按城市和盒数询价，确认运费和档期后，再收齐每个人的地址。
+
+[**14 页方案**](showcase/marketing/plan.pdf) · [**15 秒有声短片**](showcase/marketing/citrus-post.mp4) · [**复算表**](showcase/marketing/review.xlsx) · [技能与页码](showcase/marketing/README.md)
+
+[![橘信冬季企业礼赠营销方案，PDF 第 1 页](showcase/marketing/cover.jpg)](showcase/marketing/plan.pdf)
+
+**短片与方案内页**　B 版每份表单贵 10 元，每条合格询价却省了 80 元。算复购时，100 家首购企业中只有 60 家满了 30 天。点击下图查看[成本对比](showcase/marketing/page-7.png)和[复购分组](showcase/marketing/page-12.png)。
+
+<table>
+  <tr>
+    <td width="41%"><a href="showcase/marketing/citrus-post.mp4"><img src="showcase/marketing/preview.gif" width="100%" alt="橘信企业分寄短片的无声预览，点击打开有声版"/></a></td>
+    <td width="59%"><a href="showcase/marketing/page-7.png"><img src="showcase/marketing/page-7.png" width="100%" alt="PDF 第 7 页，B 版每条合格询价 120 元，比 A 版低 40%"/></a><br/><a href="showcase/marketing/page-12.png"><img src="showcase/marketing/page-12.png" width="100%" alt="PDF 第 12 页，60 家企业已满 30 天，12 家复购，复购率 20%"/></a></td>
+  </tr>
+</table>
+
+**三张轮播海报**　从礼盒外观、配送范围到询价清单。点击查看 1080 × 1440 原图。
+
+<p>
+  <a href="showcase/marketing/poster-1.jpg"><img src="showcase/marketing/poster-1.jpg" width="32%" alt="把冬天寄给你，橘信冬橘礼盒，企业分寄 30 盒起"/></a>
+  <a href="showcase/marketing/poster-2.jpg"><img src="showcase/marketing/poster-2.jpg" width="32%" alt="每盒三公斤，可申请分寄至上海、杭州和苏州"/></a>
+  <a href="showcase/marketing/poster-3.jpg"><img src="showcase/marketing/poster-3.jpg" width="32%" alt="询价准备各城盒数、期望发货日和工作联系方式"/></a>
+</p>
+
+品牌、访谈和经营数据均为虚构，产品图为 AI 生成，未实际投放。封面和两张内页直接导自最终 PDF。[拿同一份输入试做](showcase/marketing/brief.md) · [更多营销验收题](docs/marketing-examples.md)
+
 ## 技能案例
+
+### callwan-short-drama · 失物招领处的船
+
+末班车停开，值班员在黄伞下找到一把铜钥匙。她打开失物柜，一艘小船正响着汽笛。
+
+[![雨夜车站原创短剧六格分镜](showcase/callwan-short-drama/frames.jpg)](showcase/callwan-short-drama/animatic.mp4)
+
+[24 秒有声分镜 MP4](showcase/callwan-short-drama/animatic.mp4) · [分场剧本与导演自审](showcase/callwan-short-drama/README.md) · [逐镜提示词与时间规划](showcase/callwan-short-drama/storyboard.json)
+
+### callwan-editor · 同一条广告，六秒能留下什么？
+
+删去开场提问与完整填表说明，把最后 2.2 秒留给起订条件和询价入口。下图为成片四个镜头的中间帧。
+
+[![果肉、三城信封、礼盒、报价入口](showcase/callwan-editor/sheet.jpg)](showcase/callwan-editor/cutdown.mp4)
+
+[6 秒剪辑版](showcase/callwan-editor/cutdown.mp4) · [15 秒原版](showcase/marketing/citrus-post.mp4) · [帧级剪辑单与实测报告](showcase/callwan-editor/README.md)
 
 ### 营销复盘 · 为什么表单更便宜，销售却拿不到客户？
 
@@ -234,17 +316,23 @@ node <skill>/broll/scripts/create.mjs --shot kpi-quad-strip --out 01 --data 01.j
 
 ### callwan-write-article · 深度长文生产线
 
+[《多卖了 30 份早餐，为什么还少赚 240 元？》](showcase/callwan-write-article/example-02.md)把发券实验写成一篇经营手记，读者可以回到原表复算。
+
 有明确题目就直接写。需要选题时，依据读者问题、近期样本与作者能提供的材料比较方向，保留观点的证据和反例。
 
 > 案例：[《为什么你收藏了 500 篇教程，还是什么都没学会》](showcase/callwan-write-article/example-01.md) ——痛点型框架，含选题评分与去 AI 味记录；作者亲历和数据留了 `[待补]` 占位，不替作者编。
 
 ### callwan-write-xhs · 小红书图文
 
+[《公司寄年礼，地址没收齐也能问价吗？》](showcase/callwan-write-xhs/example-02.md)含三张轮播原图、可复制的询价清单和置顶回复。
+
 可以只写正文，也可以围绕实拍或授权资料做图文。按阅读任务决定首图、页数和标签。
 
 > 案例：[《普通人怎么开始跑步（无痛版）》](showcase/callwan-write-xhs/example-01.md) —— 9 图提炼式，含标题三选一、正文文案、标签与免责声明。
 
 ### callwan-de-ai · 去 AI 味改写器
+
+[读书会通知改写](showcase/callwan-de-ai/example-02.md)将迟到、取消和退费拆成三句话，保留每场活动各自的退费条件。
 
 > **改写前**："随着人工智能的飞速发展，内容创作行业正在经历深刻变革。值得注意的是……首先……其次……综上所述……"
 > **改写后**："给几个工具同一个题目，出来的初稿是不是常常长一个样——开头宏大叙事，中间三条要点，结尾升华？效率确实高。高到让人想问一句：如果所有工具写的都长一个样，用工具的意义是什么？"
@@ -286,6 +374,8 @@ node <skill>/broll/scripts/create.mjs --shot kpi-quad-strip --out 01 --data 01.j
 <p><sub>样片帧 · <a href="showcase/callwan-gen-video/sample-01.mp4">看完整 10 秒 mp4</a>（书堆上的橘猫 · seed-2-mini 档）</sub></p>
 
 ### callwan-video-script · 短视频脚本
+
+[排练室的 25 秒口播](showcase/callwan-video-script/example-02.md)用两块磁贴演示何时能加半小时，台词、手部动作、屏幕文字逐段对应。
 
 根据内容选择开场和节奏，演示留足操作时间，人物表达保留必要停顿。逐字稿和分镜可以排成一张提词卡：选中的钩子高亮，每段左边时间码、中间逐字稿（红色下划线 = 重读，「／」= 停半拍），右边这一段的画面、字幕和音效，拿着就能录。
 

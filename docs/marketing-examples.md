@@ -1,5 +1,7 @@
 # 从一次营销任务验收技能
 
+想先看完整交付，可以从[橘信冬季企业礼赠案例](../showcase/marketing/README.md)开始。也可以只拿[案例输入](../showcase/marketing/brief.md)试做，再对照 [14 页方案](../showcase/marketing/plan.pdf)和[复算表](../showcase/marketing/review.xlsx)检查判断依据。
+
 以下均为虚构演练数据，可以连同问题交给助手。建议第一次只给输入，拿到结果后再看验收点。[全部技能](../README.md#技能总览) · [证据口径](../shared/marketing-evidence.md)
 
 ## 同一批作品，换个问题会不会得到不同答案？

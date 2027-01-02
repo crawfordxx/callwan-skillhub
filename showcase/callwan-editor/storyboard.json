@@ -1,0 +1,9 @@
+{
+  "project":{"title":"橘信冬橘礼盒 · 六秒分寄版","aspect":"9:16","duration_s":6,"asl":[1,2]},
+  "shots":[
+    {"no":1,"duration_s":1,"visual":"果肉切面，左下标明每盒重量。"},
+    {"no":2,"duration_s":1.1,"visual":"信封依次写出上海、杭州、苏州。"},
+    {"no":3,"duration_s":1.7,"visual":"包装近景与企业分寄门槛。"},
+    {"no":4,"duration_s":2.2,"visual":"冬橘礼盒、邮戳与申请分寄报价入口。"}
+  ]
+}
